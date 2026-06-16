@@ -1,0 +1,2522 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stackly – Legal Services</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=2" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+  <div class="container">
+<a class="navbar-brand d-flex align-items-center gap-2" href="#" onclick="showPage('home')">
+      <img src="./logo1.webp" alt="Stackly Logo" class="navbar-brand-image" style="height: 44px; width: auto;">
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="#" onclick="showPage('home')">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" onclick="showPage('about')">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" onclick="showPage('practice')">Practice Areas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" onclick="showPage('attorneys')">Attorneys</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" onclick="showPage('blog')">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" onclick="showPage('contact')">Contact</a></li>
+      </ul>
+      <!-- Auth buttons (visible on all screen sizes) -->
+      <div class="d-flex gap-2 align-items-center" id="authButtons">
+        <a href="#" class="btn btn-outline-gold btn-sm px-3" onclick="showPage('login')">Login</a>
+        <a href="#" class="btn btn-gold btn-sm px-3" onclick="showPage('signup')">Sign Up</a>
+      </div>
+      <!-- User menu -->
+      <div class="d-flex gap-2 align-items-center d-none" id="userMenu" style="display:none!important;"></div>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== PAGE WRAPPER ===== -->
+<div id="pageWrapper">
+
+<!-- ============================== HOME PAGE ============================== -->
+<div id="page-home" class="page">
+
+  <!-- Hero -->
+  <section class="hero-section">
+    <video autoplay loop muted playsinline class="hero-video">
+      <source src="video1.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">#1 Law Agency in United State of America</p>
+      <h1 class="hero-title">
+        We Work <img src="imresizer-law.webp" alt="Law" class="hero-law-local"> For <br> Client Legal Success
+      </h1>
+      <p class="hero-sub">Expert legal representation across all practice areas — protecting your rights and delivering results.</p>
+    </div>
+    <div class="hero-scroll-indicator"><i class="bi bi-chevron-down"></i></div>
+  </section>
+
+  <!-- About Intro -->
+  <section class="section-pad about-intro-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="about-intro-image">
+            <img src="imresizer-photo-1556761175-5973dc0f32e7.webp" alt="Business professionals" class="img-fluid rounded">
+            <div class="about-intro-overlay">
+              <span class="overlay-text">Any Time</span>
+              <span class="overlay-phone">98780868</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <p class="section-eyebrow">What About Us</p>
+          <h2 class="section-title">We Earn Your Trust And Are Diligent In Your Case.</h2>
+          <p class="text-muted mt-3">Our culture nurtures and strives to achieve, creativity, legal expertise and is client focused. Daily, we enh entrepreneurial environment to be flexible and supportive.</p>
+          <ul class="about-checklist mt-4">
+            <li>Qui dolorem eum fugiat quo voluptas nulla pariatur</li>
+            <li>Aspernatur aut odit aut fugit commod o</li>
+            <li>Velit esse quam nihil molestiae consequatur</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <section class="trust-bar py-3">
+    <div class="container">
+      <div class="row align-items-center text-center g-3">
+        <div class="col-6 col-md-3"><i class="bi bi-award me-2 text-gold"></i><span class="small fw-500">Bar Association Member</span></div>
+        <div class="col-6 col-md-3"><i class="bi bi-patch-check me-2 text-gold"></i><span class="small fw-500">AV Preeminent Rated</span></div>
+        <div class="col-6 col-md-3"><i class="bi bi-trophy me-2 text-gold"></i><span class="small fw-500">Super Lawyers 2024</span></div>
+        <div class="col-6 col-md-3"><i class="bi bi-shield-check me-2 text-gold"></i><span class="small fw-500">BBB Accredited</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practice Areas -->
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="row justify-content-center text-center mb-5">
+        <div class="col-lg-6">
+          <p class="section-eyebrow">What We Do</p>
+          <h2 class="section-title">Our Practice Areas</h2>
+          <p class="text-muted">We handle complex legal matters across multiple disciplines with precision and dedication.</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" onclick="showPage('practice')">
+          <div class="practice-card">
+            <div class="practice-card-image" style="background-image: url('OIP (3).webp');">
+             
+            </div>
+            <div class="practice-icon"><i class="bi bi-building"></i></div>
+            <h4>Corporate Law</h4>
+            <p>Mergers, acquisitions, compliance, contracts and business structuring for companies of all sizes.</p>
+            <a href="404.html" class="practice-link">Learn More <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" onclick="showPage('practice')">
+          <div class="practice-card">
+            <div class="practice-card-image" style="background-image: url('OIP (1).webp');" >
+            
+            </div>
+            <div class="practice-icon"><i class="bi bi-person-badge"></i></div>
+            <h4>Criminal Defense</h4>
+            <p>Aggressive defense strategies for all criminal charges, from misdemeanors to serious felonies.</p>
+            <a href="404.html" class="practice-link">Learn More <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" onclick="showPage('practice')">
+          <div class="practice-card">
+            <div class="practice-card-image" style="background-image: url('OIP (2).webp');">
+             
+            </div>
+            <div class="practice-icon"><i class="bi bi-house-heart"></i></div>
+            <h4>Family Law</h4>
+            <p>Divorce, custody, adoption, and all family legal matters handled with compassion and expertise.</p>
+            <a href="404.html" class="practice-link">Learn More <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" onclick="showPage('practice')">
+          <div class="practice-card">
+            <div class="practice-card-image" style="background-image: url('real.webp');">
+             
+            </div>
+            <div class="practice-icon"><i class="bi bi-house"></i></div>
+            <h4>Real Estate Law</h4>
+            <p>Property transactions, disputes, zoning matters and real estate litigation across all sectors.</p>
+            <a href="404.html" class="practice-link">Learn More <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" onclick="showPage('practice')">
+          <div class="practice-card">
+              <div class="practice-card-image" style="background-image: url('OIP (5).webp');">
+             
+            </div>
+            <div class="practice-icon"><i class="bi bi-person-lines-fill"></i></div>
+            <h4>Personal Injury</h4>
+            <p>Accident victims deserve justice. We fight to get you maximum compensation for your injuries.</p>
+            <a href="404.html" class="practice-link">Learn More <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" onclick="showPage('practice')">
+          <div class="practice-card">
+             <div class="practice-card-image" style="background-image: url('OIP (6).webp');">
+             
+            </div>
+
+            <div class="practice-icon"><i class="bi bi-file-earmark-text"></i></div>
+            <h4>Immigration Law</h4>
+            <p>Visas, green cards, citizenship, asylum and all immigration matters handled professionally.</p>
+            <a href="404.html" class="practice-link">Learn More <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section-pad bg-dark-law" id="whySection">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <p class="section-eyebrow text-gold reveal-fade-up">Why Kanun</p>
+          <h2 class="section-title text-white reveal-fade-up" style="font-size: clamp(2rem, 3vw, 3.2rem); line-height: 1.2;">The Legal Team That Fights For You</h2>
+          <p class="text-muted-light mt-3 mb-5 reveal-fade-up" style="font-size: 1.05rem; line-height: 1.7;">For over three decades, Kanun Law Firm has been the trusted choice for individuals and businesses requiring skilled legal representation.</p>
+          <div class="why-list">
+            <div class="why-item reveal-fade-up" data-delay="0">
+              <div class="why-icon-wrap"><i class="bi bi-check2-circle"></i></div>
+              <div>
+                <h5 class="text-white mb-2" style="font-size: 1.2rem;">Proven Track Record</h5>
+                <p class="text-muted-light mb-0 small" style="opacity: 0.75; line-height: 1.6;">Over 2,500 successful cases across all practice areas with a 98% client satisfaction rate.</p>
+              </div>
+            </div>
+            <div class="why-item reveal-fade-up" data-delay="150">
+              <div class="why-icon-wrap"><i class="bi bi-check2-circle"></i></div>
+              <div>
+                <h5 class="text-white mb-2" style="font-size: 1.2rem;">Client-First Approach</h5>
+                <p class="text-muted-light mb-0 small" style="opacity: 0.75; line-height: 1.6;">Every case receives personalized attention and a tailored legal strategy designed for success.</p>
+              </div>
+            </div>
+            <div class="why-item reveal-fade-up" data-delay="300">
+              <div class="why-icon-wrap"><i class="bi bi-check2-circle"></i></div>
+              <div>
+                <h5 class="text-white mb-2" style="font-size: 1.2rem;">Transparent Billing</h5>
+                <p class="text-muted-light mb-0 small" style="opacity: 0.75; line-height: 1.6;">No hidden fees. Clear, honest billing practices so you always know where you stand.</p>
+              </div>
+            </div>
+          </div>
+          <div class="mt-5 reveal-fade-up" data-delay="400">
+            <a href="#" class="btn btn-gold btn-lg px-5 py-3" onclick="showPage('about')" style="font-size: 1rem; letter-spacing: 0.05em;">Learn More About Us</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="row g-4 mt-lg-0 mt-4">
+            <div class="col-6">
+              <div class="stat-card stat-enter" data-delay="100">
+                <span class="stat-number" data-target="30" data-suffix="+">0</span>
+                <p class="stat-label mb-0">Years Experience</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-card stat-enter" data-delay="250">
+                <span class="stat-number" data-target="2500" data-suffix="+">0</span>
+                <p class="stat-label mb-0">Cases Won</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-card stat-enter" data-delay="400">
+                <span class="stat-number" data-target="50" data-suffix="+">0</span>
+                <p class="stat-label mb-0">Expert Lawyers</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-card stat-enter" data-delay="550">
+                <span class="stat-number" data-target="15" data-suffix="+">0</span>
+                <p class="stat-label mb-0">Awards Won</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Attorneys Preview -->
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="row justify-content-center text-center mb-5">
+        <div class="col-lg-6">
+          <p class="section-eyebrow">The Team</p>
+          <h2 class="section-title">Meet Our Top Attorneys</h2>
+        </div>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6 col-lg-3">
+          <div class="attorney-card-img">
+            <img src="image-4.webp" alt="Sarah Mitchell" class="img-fluid" />
+            <div class="attorney-card-body">
+              <h5>Sarah Mitchell</h5>
+              <p class="text-muted small">Managing Partner</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="attorney-card-img">
+            <img src="image-3.webp" alt="James Richardson" class="img-fluid" />
+            <div class="attorney-card-body">
+              <h5>James Richardson</h5>
+              <p class="text-muted small">Senior Partner</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="attorney-card-img">
+            <img src="image-2 (1).webp" alt="David Kumar" class="img-fluid" />
+            <div class="attorney-card-body">
+              <h5>David Kumar</h5>
+              <p class="text-muted small">Senior Associate</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="attorney-card-img">
+            <img src="image-1 (1).webp" alt="Emma Lawson" class="img-fluid" />
+            <div class="attorney-card-body">
+              <h5>Emma Lawson</h5>
+              <p class="text-muted small">Associate Attorney</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4"><a href="404.html" class="btn btn-outline-dark px-4" onclick="showPage('attorneys')">View All Attorneys</a></div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section-pad testimonial-section">
+    <div class="container">
+      <div class="row justify-content-center text-center mb-5">
+        <div class="col-lg-6">
+          <p class="section-eyebrow">Client Stories</p>
+          <h2 class="section-title">What Our Clients Say</h2>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div class="stars mb-2">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Kanun Law Firm helped me win a complex corporate dispute. Their team was professional, knowledgeable, and always available. Highly recommended!"</p>
+            <div class="testimonial-author"><div class="author-avatar">MJ</div><div><strong>Michael Johnson</strong><span class="d-block text-muted small">CEO, TechCorp Inc.</span></div></div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div class="stars mb-2">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"During the most difficult time of my life, the family law team at Kanun provided exceptional guidance and support. They truly care about their clients."</p>
+            <div class="testimonial-author"><div class="author-avatar">AL</div><div><strong>Amanda Lewis</strong><span class="d-block text-muted small">Private Client</span></div></div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div class="stars mb-2">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"The immigration team made our entire process seamless. Their expertise saved us months of waiting and uncertainty. Truly outstanding service."</p>
+            <div class="testimonial-author"><div class="author-avatar">RK</div><div><strong>Rahul Kumar</strong><span class="d-block text-muted small">Business Owner</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Consultation -->
+  <section class="section-pad consultation-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-eyebrow">Schedule Consultation</p>
+        <h2 class="section-title">Schedule A Free Consultation</h2>
+      </div>
+      <div class="row align-items-center g-4">
+        <div class="col-lg-4 text-center">
+          <div class="consultation-image-wrap">
+            <div class="consultation-circle">
+              <img src="image-4.webp" alt="Schedule a time" class="consultation-img">
+            </div>
+            <div class="consultation-badge">01</div>
+          </div>
+          <h4 class="consultation-step-title">Schedule A Time</h4>
+          <p class="text-muted small consultation-desc">Conceptualize multifunctional human capital.</p>
+        </div>
+        <div class="col-lg-4 text-center">
+          <div class="consultation-image-wrap">
+            <div class="consultation-circle">
+              <img src="image-2 (1).webp" alt="Meet consultation" class="consultation-img">
+            </div>
+            <div class="consultation-badge">02</div>
+          </div>
+          <h4 class="consultation-step-title">Meet With A Consultation</h4>
+          <p class="text-muted small consultation-desc">Credibly conceptualize multifunctional human capital.</p>
+        </div>
+        <div class="col-lg-4 text-center">
+          <div class="consultation-image-wrap">
+            <div class="consultation-circle">
+              <img src="image-1 (1).webp" alt="Plan success" class="consultation-img">
+            </div>
+            <div class="consultation-badge">03</div>
+          </div>
+          <h4 class="consultation-step-title">Plan For Success</h4>
+          <p class="text-muted small consultation-desc">Credibly conceptualize multifunctional human capital.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Plan -->
+  <section class="section-pad pricing-section">
+    <div class="container">
+      <div class="row align-items-start g-5">
+        <div class="col-lg-4">
+          <p class="section-eyebrow">Pricing Plan</p>
+          <h2 class="section-title">Choose A Plan Your Need</h2>
+          <p class="text-muted mt-3">We are a team of dedicated professionals with decades of experience industries.</p>
+          <a href="404.html" class="btn btn-gold mt-4" onclick="showPage('contact')">View More <i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+        <div class="col-lg-4">
+          <div class="pricing-card popular-card">
+            <div class="pricing-card-inner">
+              <h3 class="pricing-plan-name">Popular</h3>
+              <p class="pricing-plan-desc">Consultation with a lawyer for your personal solution with basic plan.</p>
+              <div class="pricing-amount">$355<span class="pricing-period">/Month</span></div>
+              <a href="404.html" class="btn btn-dark-pricing w-100" onclick="showPage('contact')">Get Started <i class="bi bi-arrow-right ms-2"></i></a>
+              <ul class="pricing-features">
+                <li>Criminal Defense with junior lawyer</li>
+                <li>Domestic Violence with junior lawyer</li>
+                <li>Family violence disputed case</li>
+                <li>Personal injury law deffense</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="pricing-card">
+            <div class="pricing-card-inner">
+              <h3 class="pricing-plan-name">Premium</h3>
+              <p class="pricing-plan-desc">Consultation with a lawyer for your personal solution with basic plan.</p>
+              <div class="pricing-amount">$455<span class="pricing-period">/Month</span></div>
+              <a href="404.html" class="btn btn-gold w-100" onclick="showPage('contact')">Get Started <i class="bi bi-arrow-right ms-2"></i></a>
+              <ul class="pricing-features">
+                <li>Criminal Defense with junior lawyer</li>
+                <li>Domestic Violence with junior lawyer</li>
+                <li>Family violence disputed case</li>
+                <li>Personal injury law deffense</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Attorneys Carousel -->
+  <section class="section-pad attorneys-carousel-section">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-4">
+          <p class="section-eyebrow">Our Attorney</p>
+          <h2 class="section-title text-white carousel-title">Committed To Your Legal Success.</h2>
+          <div class="carousel-arrows d-none d-lg-flex gap-3 mt-4">
+            <button class="carousel-arrow arrow-prev"><i class="bi bi-arrow-left"></i></button>
+            <button class="carousel-arrow arrow-next"><i class="bi bi-arrow-right"></i></button>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="attorneys-track-wrapper">
+            <div class="attorneys-track" id="attorneysTrack">
+              <div class="attorney-slide">
+                <div class="attorney-card-large">
+                  <div class="attorney-large-img" style="background-color: #2c3e50; background-image: url('law1.webp'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
+                  <h4>James Richardson</h4>
+                  <p class="text-gold small">Senior Partner</p>
+                  <p class="text-muted-light small">Corporate & Business Law</p>
+                </div>
+              </div>
+              <div class="attorney-slide">
+                <div class="attorney-card-large">
+                  <div class="attorney-large-img" style="background-color: #1a1a2e; background-image: url('image-4.webp'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
+                  <h4>Sarah Mitchell</h4>
+                  <p class="text-gold small">Managing Partner</p>
+                  <p class="text-muted-light small">Family & Criminal Law</p>
+                </div>
+              </div>
+              <div class="attorney-slide">
+                <div class="attorney-card-large">
+                  <div class="attorney-large-img" style="background-color: #2c1810; background-image: url('image-2 (1).webp'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
+                  <h4>David Kumar</h4>
+                  <p class="text-gold small">Senior Associate</p>
+                  <p class="text-muted-light small">Immigration Law</p>
+                </div>
+              </div>
+              <div class="attorney-slide">
+                <div class="attorney-card-large">
+                  <div class="attorney-large-img" style="background-color: #1b5e20; background-image: url('image-3.webp'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
+                  <h4>Emma Lawson</h4>
+                  <p class="text-gold small">Associate Attorney</p>
+                  <p class="text-muted-light small">Real Estate Law</p>
+                </div>
+              </div>
+              <div class="attorney-slide">
+                <div class="attorney-card-large">
+                  <div class="attorney-large-img" style="background-color: #4a148c; background-image: url('image-4.webp'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
+                  <h4>Thomas Chen</h4>
+                  <p class="text-gold small">Senior Associate</p>
+                  <p class="text-muted-light small">Personal Injury</p>
+                </div>
+              </div>
+              <div class="attorney-slide">
+                <div class="attorney-card-large">
+                  <div class="attorney-large-img" style="background-color: #bf360c; background-image: url('image-2 (1).webp'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
+                  <h4>Olivia Parker</h4>
+                  <p class="text-gold small">Associate Attorney</p>
+                  <p class="text-muted-light small">Criminal Defense</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-7">
+          <h2 class="cta-title">Ready to Discuss Your Legal Needs?</h2>
+          <p class="cta-sub">Schedule a free consultation with one of our experienced attorneys today.</p>
+          <a href="404.html" class="btn btn-gold btn-lg px-5 me-3" onclick="showPage('contact')">Get Free Consultation</a>
+          <a href="404.html" class="btn btn-outline-light btn-lg px-5" onclick="showPage('contact')">Call Us Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- end home -->
+
+<!-- ============================== ABOUT PAGE ============================== -->
+<div id="page-about" class="page d-none">
+  <div class="page-hero">
+      <img src="about1.webp" alt="Practice Areas" class="about1-img">
+    <div class="container">
+      <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="#" onclick="showPage('home')">Home</a></li><li class="breadcrumb-item active">About Us</li></ol></nav>
+      <h1 class="page-hero-title">About Kanun Law Firm</h1>
+    </div>
+  </div>
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-title">Three Decades of Legal Excellence</h2>
+          <p class="text-muted">Founded in 1995, Kanun Law Firm has grown from a small practice to one of the region's most respected full-service law firms. Our founding partners believed that every client deserves exceptional legal representation regardless of the complexity of their case.</p>
+          <p class="text-muted">Today, with over 50 attorneys across 6 practice areas, we continue to uphold those founding values while embracing modern legal technology to better serve our clients.</p>
+          <div class="row g-3 mt-3">
+            <div class="col-6"><div class="about-stat-card"><h3 class="text-gold">1995</h3><p class="mb-0 small text-muted">Year Founded</p></div></div>
+            <div class="col-6"><div class="about-stat-card"><h3 class="text-gold">50+</h3><p class="mb-0 small text-muted">Expert Attorneys</p></div></div>
+            <div class="col-6"><div class="about-stat-card"><h3 class="text-gold">6</h3><p class="mb-0 small text-muted">Practice Areas</p></div></div>
+            <div class="col-6"><div class="about-stat-card"><h3 class="text-gold">3</h3><p class="mb-0 small text-muted">Office Locations</p></div></div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="about-image-block">
+            <video class="w-100 shadow-lg" autoplay loop muted playsinline style="border-radius: 16px; height: 360px; object-fit: cover;">
+              <source src="video1.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section-pad bg-light">
+    <div class="container">
+      <div class="row justify-content-center text-center mb-5"><div class="col-lg-6"><p class="section-eyebrow">Core Values</p><h2 class="section-title">What We Stand For</h2></div></div>
+      <div class="row g-4">
+        <div class="col-md-3"><div class="value-card text-center"><div class="value-icon"><i class="bi bi-shield-check"></i></div><h5>Integrity</h5><p class="text-muted small">We operate with complete transparency and honesty in every aspect of our practice.</p></div></div>
+        <div class="col-md-3"><div class="value-card text-center"><div class="value-icon"><i class="bi bi-star"></i></div><h5>Excellence</h5><p class="text-muted small">We set the highest standards for legal work and continuously exceed expectations.</p></div></div>
+        <div class="col-md-3"><div class="value-card text-center"><div class="value-icon"><i class="bi bi-people"></i></div><h5>Client Focus</h5><p class="text-muted small">Every decision we make centers on achieving the best outcome for our clients.</p></div></div>
+        <div class="col-md-3"><div class="value-card text-center"><div class="value-icon"><i class="bi bi-lightbulb"></i></div><h5>Innovation</h5><p class="text-muted small">We embrace modern legal technology to deliver faster, smarter solutions.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5">
+          <p class="section-eyebrow">Our Work Process</p>
+          <h2 class="section-title" style="font-size: 3rem; line-height: 1.15;">Understanding Our Work Process</h2>
+          <div class="process-image mt-4">
+            <img src="OIP (3).webp" alt="Work Process" class="img-fluid rounded shadow" style="height: 280px; width: 100%; object-fit: cover;" />
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="process-timeline">
+            <div class="timeline-line"></div>
+            <div class="process-item">
+              <div class="process-number">01</div>
+              <div class="process-content">
+                <h4>Business Plan</h4>
+                <p class="text-muted">We begin by evaluating your current business landscape and setting clear, measurable goals to guide current business landscape and setting, measurable together.</p>
+              </div>
+            </div>
+            <div class="process-item">
+              <div class="process-number">02</div>
+              <div class="process-content">
+                <h4>Information Gather</h4>
+                <p class="text-muted">We begin by evaluating your current business landscape and setting clear, measurable goals to guide current business landscape and setting, measurable together.</p>
+              </div>
+            </div>
+            <div class="process-item">
+              <div class="process-number">03</div>
+              <div class="process-content">
+                <h4>Competitor Analysis</h4>
+                <p class="text-muted">We begin by evaluating your current business landscape and setting clear, measurable goals to guide current business landscape and setting, measurable together.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="history-header d-flex justify-content-between align-items-start mb-5">
+        <div>
+          <p class="section-eyebrow">Our History</p>
+          <h2 class="section-title" style="font-size: 3.5rem; line-height: 1.2; max-width: 500px;">Proven Experience, Unwavering Justice.</h2>
+        </div>
+        <div class="history-arrows d-none d-lg-flex gap-3 mt-2">
+          <button class="history-arrow arrow-prev"><i class="bi bi-arrow-left"></i></button>
+          <button class="history-arrow arrow-next"><i class="bi bi-arrow-right"></i></button>
+        </div>
+      </div>
+      <div class="history-timeline">
+        <div class="timeline-track"></div>
+        <div class="row g-4">
+          <div class="col-md-3">
+            <div class="history-item">
+              <div class="history-year">2025</div>
+              <h4 class="history-title">Achievement</h4>
+              <p class="text-muted small">Our criminal defense attorneys will protect your rights in court.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="history-item">
+              <div class="history-year">2012</div>
+              <h4 class="history-title">Multiple Branch</h4>
+              <p class="text-muted small">Our criminal defense attorneys will protect your rights in court.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="history-item">
+              <div class="history-year">2015</div>
+              <h4 class="history-title">Trending In World</h4>
+              <p class="text-muted small">Our criminal defense attorneys will protect your rights in court.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="history-item">
+              <div class="history-year">2019</div>
+              <h4 class="history-title">Evolved Over</h4>
+              <p class="text-muted small">Our criminal defense attorneys will protect your rights in court.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ============================== PRACTICE AREAS PAGE ============================== -->
+<div id="page-practice" class="page d-none">
+  <div class="page-hero">
+    <img src="image-2.webp" alt="Practice Areas" class="about1-img">
+    <div class="container">
+      <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="#" onclick="showPage('home')">Home</a></li><li class="breadcrumb-item active">Practice Areas</li></ol></nav>
+      <h1 class="page-hero-title">Our Practice Areas</h1>
+    </div>
+  </div>
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <div class="row g-4">
+            <div class="col-md-6"><div class="practice-detail-card"><div class="pdc-icon"><i class="bi bi-building"></i></div><h4>Corporate Law</h4><p class="text-muted">We advise companies on mergers, acquisitions, joint ventures, corporate governance, and compliance with regulatory requirements.</p><ul class="practice-list"><li>Business Formation & Structure</li><li>Mergers & Acquisitions</li><li>Contract Drafting & Review</li><li>Regulatory Compliance</li></ul></div></div>
+            <div class="col-md-6"><div class="practice-detail-card"><div class="pdc-icon"><i class="bi bi-person-badge"></i></div><h4>Criminal Defense</h4><p class="text-muted">Our criminal defense attorneys are seasoned trial lawyers who fight aggressively to protect your rights and freedom.</p><ul class="practice-list"><li>Felony & Misdemeanor Defense</li><li>DUI / DWI Defense</li><li>White Collar Crime</li><li>Appeals & Post-Conviction</li></ul></div></div>
+            <div class="col-md-6"><div class="practice-detail-card"><div class="pdc-icon"><i class="bi bi-house-heart"></i></div><h4>Family Law</h4><p class="text-muted">Compassionate and strategic representation for all family law matters, protecting your family's best interests.</p><ul class="practice-list"><li>Divorce & Separation</li><li>Child Custody & Support</li><li>Adoption Proceedings</li><li>Domestic Violence</li></ul></div></div>
+            <div class="col-md-6"><div class="practice-detail-card"><div class="pdc-icon"><i class="bi bi-house"></i></div><h4>Real Estate Law</h4><p class="text-muted">From residential purchases to large commercial transactions, our real estate attorneys handle it all.</p><ul class="practice-list"><li>Property Transactions</li><li>Title & Deed Issues</li><li>Landlord-Tenant Disputes</li><li>Zoning & Land Use</li></ul></div></div>
+            <div class="col-md-6"><div class="practice-detail-card"><div class="pdc-icon"><i class="bi bi-person-lines-fill"></i></div><h4>Personal Injury</h4><p class="text-muted">We fight to ensure accident victims receive full and fair compensation for their injuries and losses.</p><ul class="practice-list"><li>Auto & Truck Accidents</li><li>Slip & Fall Injuries</li><li>Medical Malpractice</li><li>Wrongful Death</li></ul></div></div>
+            <div class="col-md-6"><div class="practice-detail-card"><div class="pdc-icon"><i class="bi bi-file-earmark-text"></i></div><h4>Immigration Law</h4><p class="text-muted">Comprehensive immigration services for individuals, families, and businesses navigating the complex immigration system.</p><ul class="practice-list"><li>Work & Business Visas</li><li>Green Card Applications</li><li>Citizenship & Naturalization</li><li>Deportation Defense</li></ul></div></div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="sidebar-card mb-4">
+            <h5 class="sidebar-title">Free Consultation</h5>
+            <p class="text-muted small">Speak with an attorney about your case. No obligation, completely confidential.</p>
+            <a href="404.html" class="btn btn-gold w-100" onclick="showPage('contact')">Book Consultation</a>
+          </div>
+          <div class="sidebar-card">
+            <h5 class="sidebar-title">Emergency Legal Help?</h5>
+            <p class="text-muted small">Available 24/7 for urgent legal matters.</p>
+            <a href="404.html" class="btn btn-outline-dark w-100"><i class="bi bi-telephone me-2"></i>1-800-Stackly-LAW</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== ATTORNEYS PAGE ============================== -->
+<div id="page-attorneys" class="page d-none">
+  <div class="page-hero">
+    <img src="image-1.webp" alt="Practice Areas" class="about1-img">
+    <div class="container">
+      <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="#" onclick="showPage('home')">Home</a></li><li class="breadcrumb-item active">Our Attorneys</li></ol></nav>
+      <h1 class="page-hero-title">Meet Our Legal Team</h1>
+    </div>
+  </div>
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4"><div class="attorney-detail-card"><div class="attorney-avatar-lg" style="background:linear-gradient(135deg,#1a1a2e,#16213e)">JR</div><h4>James Richardson</h4><p class="text-gold fw-500 mb-1">Senior Partner</p><p class="text-muted small">Corporate & Business Law</p><p class="text-muted small">30+ years experience in corporate mergers, acquisitions and business transactions exceeding $2B in value.</p><div class="d-flex gap-2 flex-wrap"><span class="badge-practice">Corporate Law</span><span class="badge-practice">M&A</span></div><a href="404.html" class="btn btn-outline-dark btn-sm mt-3 w-100" onclick="showPage('contact')">Book Consultation</a></div></div>
+        <div class="col-md-6 col-lg-4"><div class="attorney-detail-card"><div class="attorney-avatar-lg" style="background:linear-gradient(135deg,#0f3460,#533483)">SM</div><h4>Sarah Mitchell</h4><p class="text-gold fw-500 mb-1">Managing Partner</p><p class="text-muted small">Family & Criminal Law</p><p class="text-muted small">25+ years helping families navigate the most challenging legal situations with compassion and expertise.</p><div class="d-flex gap-2 flex-wrap"><span class="badge-practice">Family Law</span><span class="badge-practice">Criminal</span></div><a href="404.html" class="btn btn-outline-dark btn-sm mt-3 w-100" onclick="showPage('contact')">Book Consultation</a></div></div>
+        <div class="col-md-6 col-lg-4"><div class="attorney-detail-card"><div class="attorney-avatar-lg" style="background:linear-gradient(135deg,#2c1810,#5d3a1a)">DK</div><h4>David Kumar</h4><p class="text-gold fw-500 mb-1">Senior Associate</p><p class="text-muted small">Immigration Law</p><p class="text-muted small">20+ years in immigration helping thousands of individuals and families achieve their American dream Maruthupandiyan.</p><div class="d-flex gap-2 flex-wrap"><span class="badge-practice">Immigration</span><span class="badge-practice">Visa</span></div><a href="404.html" class="btn btn-outline-dark btn-sm mt-3 w-100" onclick="showPage('contact')">Book Consultation</a></div></div>
+        <div class="col-md-6 col-lg-4"><div class="attorney-detail-card"><div class="attorney-avatar-lg" style="background:linear-gradient(135deg,#1b5e20,#2e7d32)">EL</div><h4>Emma Lawson</h4><p class="text-gold fw-500 mb-1">Associate Attorney</p><p class="text-muted small">Real Estate Law</p><p class="text-muted small">15+ years handling complex real estate transactions and disputes for residential and commercial clients.</p><div class="d-flex gap-2 flex-wrap"><span class="badge-practice">Real Estate</span><span class="badge-practice">Property</span></div><a href="404.html" class="btn btn-outline-dark btn-sm mt-3 w-100" onclick="showPage('contact')">Book Consultation</a></div></div>
+        <div class="col-md-6 col-lg-4"><div class="attorney-detail-card"><div class="attorney-avatar-lg" style="background:linear-gradient(135deg,#4a148c,#7b1fa2)">TC</div><h4>Thomas Chen</h4><p class="text-gold fw-500 mb-1">Senior Associate</p><p class="text-muted small">Personal Injury</p><p class="text-muted small">18+ years securing maximum compensation for personal injury victims in state and federal courts.</p><div class="d-flex gap-2 flex-wrap"><span class="badge-practice">Personal Injury</span><span class="badge-practice">Litigation</span></div><a href="404.html" class="btn btn-outline-dark btn-sm mt-3 w-100" onclick="showPage('contact')">Book Consultation</a></div></div>
+        <div class="col-md-6 col-lg-4"><div class="attorney-detail-card"><div class="attorney-avatar-lg" style="background:linear-gradient(135deg,#bf360c,#e64a19)">OP</div><h4>Olivia Parker</h4><p class="text-gold fw-500 mb-1">Associate Attorney</p><p class="text-muted small">Criminal Defense</p><p class="text-muted small">12+ years fighting aggressively for clients facing criminal charges at all levels of the justice system.</p><div class="d-flex gap-2 flex-wrap"><span class="badge-practice">Criminal</span><span class="badge-practice">Defense</span></div><a href="404.html" class="btn btn-outline-dark btn-sm mt-3 w-100" onclick="showPage('contact')">Book Consultation</a></div></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== BLOG PAGE ============================== -->
+<div id="page-blog" class="page d-none">
+  <div class="page-hero">
+    <img src="image-2.webp" alt="Practice Areas" class="about1-img">
+    <div class="container">
+      <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="#" onclick="showPage('home')">Home</a></li><li class="breadcrumb-item active">Blog</li></ol></nav>
+      <h1 class="page-hero-title">Legal Insights & News</h1>
+    </div>
+  </div>
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <div class="row g-4">
+            <div class="col-md-6"><div class="blog-card"><div class="blog-cat">Corporate Law</div><h5>Understanding Mergers and Acquisitions in 2025</h5><p class="text-muted small">A comprehensive guide to navigating the complex world of corporate M&A transactions...</p><div class="blog-meta"><span><i class="bi bi-calendar3 me-1"></i>Jan 15, 2025</span><span class="ms-3"><i class="bi bi-person me-1"></i>James Richardson</span></div></div></div>
+            <div class="col-md-6"><div class="blog-card"><div class="blog-cat">Family Law</div><h5>Child Custody Laws: What Every Parent Should Know</h5><p class="text-muted small">Navigating child custody proceedings can be emotionally challenging. Here's what you need to know...</p><div class="blog-meta"><span><i class="bi bi-calendar3 me-1"></i>Jan 10, 2025</span><span class="ms-3"><i class="bi bi-person me-1"></i>Sarah Mitchell</span></div></div></div>
+            <div class="col-md-6"><div class="blog-card"><div class="blog-cat">Immigration</div><h5>New Immigration Policy Changes You Must Know</h5><p class="text-muted small">Recent changes to immigration law have significant implications for visa holders and applicants...</p><div class="blog-meta"><span><i class="bi bi-calendar3 me-1"></i>Jan 5, 2025</span><span class="ms-3"><i class="bi bi-person me-1"></i>David Kumar</span></div></div></div>
+            <div class="col-md-6"><div class="blog-card"><div class="blog-cat">Real Estate</div><h5>Real Estate Investment: Legal Pitfalls to Avoid</h5><p class="text-muted small">Before making your next real estate investment, ensure you understand these critical legal considerations...</p><div class="blog-meta"><span><i class="bi bi-calendar3 me-1"></i>Dec 28, 2024</span><span class="ms-3"><i class="bi bi-person me-1"></i>Emma Lawson</span></div></div></div>
+            <div class="col-md-6"><div class="blog-card"><div class="blog-cat">Criminal Defense</div><h5>Your Rights During a Police Stop or Arrest</h5><p class="text-muted small">Know your constitutional rights. Here's what you should and shouldn't do if you're stopped by police...</p><div class="blog-meta"><span><i class="bi bi-calendar3 me-1"></i>Dec 20, 2024</span><span class="ms-3"><i class="bi bi-person me-1"></i>Olivia Parker</span></div></div></div>
+            <div class="col-md-6"><div class="blog-card"><div class="blog-cat">Personal Injury</div><h5>Steps to Take After a Car Accident</h5><p class="text-muted small">The actions you take immediately after a car accident can significantly impact your legal claim...</p><div class="blog-meta"><span><i class="bi bi-calendar3 me-1"></i>Dec 15, 2024</span><span class="ms-3"><i class="bi bi-person me-1"></i>Thomas Chen</span></div></div></div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="sidebar-card mb-4">
+            <h5 class="sidebar-title">Categories</h5>
+            <ul class="category-list"><li onclick="void(0)">Corporate Law <span class="badge-count">12</span></li><li onclick="void(0)">Family Law <span class="badge-count">8</span></li><li onclick="void(0)">Criminal Defense <span class="badge-count">10</span></li><li onclick="void(0)">Real Estate <span class="badge-count">6</span></li><li onclick="void(0)">Immigration <span class="badge-count">9</span></li><li onclick="void(0)">Personal Injury <span class="badge-count">7</span></li></ul>
+          </div>
+          <div class="sidebar-card">
+            <h5 class="sidebar-title">Newsletter</h5>
+            <p class="text-muted small">Stay updated with the latest legal news.</p>
+            <input type="email" class="form-control mb-2" placeholder="Your email address" />
+            <button class="btn btn-gold w-100">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== CONTACT PAGE ============================== -->
+<div id="page-contact" class="page d-none">
+  <div class="page-hero">
+     <img src="gavel.webp" alt="Practice Areas" class="about1-img">
+    <div class="container">
+      <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="#" onclick="showPage('home')">Home</a></li><li class="breadcrumb-item active">Contact</li></ol></nav>
+      <h1 class="page-hero-title">Get In Touch</h1>
+    </div>
+  </div>
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-7">
+          <h3 class="mb-4">Schedule a Free Consultation</h3>
+          <div class="contact-form">
+            <form onsubmit="handleContactForm(event)">
+            <div class="row g-3">
+              <div class="col-md-6"><label class="form-label">First Name</label><input id="firstName" type="text" class="form-control" placeholder="John" required /></div>
+              <div class="col-md-6"><label class="form-label">Last Name</label><input id="lastName" type="text" class="form-control" placeholder="Doe" required /></div>
+              <div class="col-md-6"><label class="form-label">Email Address</label><input id="contactEmail" type="email" class="form-control" placeholder="john@example.com" required /></div>
+              <div class="col-md-6"><label class="form-label">Phone Number</label><input id="phone" type="tel" class="form-control" placeholder="+1 (555) 000-0000" /></div>
+              <div class="col-12"><label class="form-label">Practice Area</label><select id="practiceArea" class="form-select" required><option>Select Practice Area</option><option>Corporate Law</option><option>Criminal Defense</option><option>Family Law</option><option>Real Estate</option><option>Personal Injury</option><option>Immigration</option></select></div>
+              <div class="col-12"><label class="form-label">Describe Your Legal Matter</label><textarea id="message" class="form-control" rows="5" placeholder="Please briefly describe your legal situation..." required></textarea></div>
+              <div class="col-12"><button class="btn btn-gold btn-lg px-5" type="submit">Send Message <i class="bi bi-arrow-right ms-2"></i></button></div>
+            </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="contact-info">
+            <div class="contact-info-item"><div class="ci-icon"><i class="bi bi-geo-alt"></i></div><div><h6>Office Address</h6><p class="text-muted small mb-0">123 Legal Avenue, Suite 400<br>New York, NY 10001</p></div></div>
+            <div class="contact-info-item"><div class="ci-icon"><i class="bi bi-telephone"></i></div><div><h6>Phone Number</h6><p class="text-muted small mb-0">+1 (800) 526-5867<br>Available 24/7 for emergencies</p></div></div>
+            <div class="contact-info-item"><div class="ci-icon"><i class="bi bi-envelope"></i></div><div><h6>Email Address</h6><p class="text-muted small mb-0">contact@kanunlaw.com<br>We reply within 24 hours</p></div></div>
+            <div class="contact-info-item"><div class="ci-icon"><i class="bi bi-clock"></i></div><div><h6>Office Hours</h6><p class="text-muted small mb-0">Mon–Fri: 9:00 AM – 6:00 PM<br>Sat: 10:00 AM – 2:00 PM</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== LOGIN PAGE ============================== -->
+<div id="page-login" class="page d-none">
+  <div class="auth-page">
+    <div class="floating-shapes">
+      <div class="floating-shape"></div>
+      <div class="floating-shape"></div>
+      <div class="floating-shape"></div>
+      <div class="floating-shape"></div>
+      <div class="floating-shape"></div>
+    </div>
+    <div class="auth-container">
+      <div class="auth-card">
+        <div class="auth-logo-wrapper" onclick="showPage('home')">
+          <img src="logo1.webp" alt="stackly Logo" class="navbar-brand-image" style="height: 90px; width: auto;" />
+          
+        </div>
+        <h2 class="auth-title">Welcome Back</h2>
+        <p class="auth-subtitle">Sign in to access your legal portal</p>
+        <form onsubmit="doLogin(); return false;">
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-control" id="loginEmail" autocomplete="off" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Password</label>
+            <div class="input-group">
+              <input type="password" class="form-control" id="loginPassword" autocomplete="off" oninput="updateStrength('login')" required />
+              <button class="password-toggle" type="button" onclick="togglePass('loginPassword')">
+                <i class="bi bi-eye" id="loginEyeIcon"></i>
+              </button>
+            </div>
+            <div class="strength-bars">
+              <div id="loginStr1" class="strength-bar"></div>
+              <div id="loginStr2" class="strength-bar"></div>
+              <div id="loginStr3" class="strength-bar"></div>
+              <div id="loginStr4" class="strength-bar"></div>
+            </div>
+            <p id="loginStrLabel" class="strength-label"></p>
+          </div>
+          <div class="form-group">
+            <label class="form-label fw-500">Select Your Role</label>
+            <div class="role-selector">
+              <div class="role-option" id="role-client" onclick="selectRole('client')">
+                <div class="role-icon"><i class="bi bi-person"></i></div>
+                <div><strong>Client</strong><p class="small text-muted mb-0">Manage cases & documents</p></div>
+              </div>
+              <div class="role-option" id="role-attorney" onclick="selectRole('attorney')">
+                <div class="role-icon"><i class="bi bi-briefcase"></i></div>
+                <div><strong>Attorney</strong><p class="small text-muted mb-0">Manage clients & hearings</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="form-group d-flex justify-content-between align-items-center">
+            <div class="checkbox-wrapper">
+              <input type="checkbox" class="form-check-input" id="rememberMe" />
+              <label class="form-check-label small" for="rememberMe">Remember me</label>
+            </div>
+            <a href="404.html" class="forgot-link">Forgot Password?</a>
+          </div>
+          <button class="btn btn-gold btn-lg" type="submit" onclick="doLogin()">Sign In <i class="bi bi-arrow-right ms-2"></i></button>
+        </form>
+        <div class="auth-footer">
+          <p class="small text-muted mb-0">Don't have an account? <a href="#" onclick="showPage('signup')">Create Account</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== SIGNUP PAGE ============================== -->
+<div id="page-signup" class="page d-none">
+  <div class="auth-page">
+    <div class="floating-shapes">
+      <div class="floating-shape"></div>
+      <div class="floating-shape"></div>
+      <div class="floating-shape"></div>
+      <div class="floating-shape"></div>
+      <div class="floating-shape"></div>
+    </div>
+    <div class="auth-container signup-container">
+      <div class="auth-card">
+        <div class="auth-logo-wrapper" onclick="showPage('home')">
+          <img src="logo1.webp" alt="stackly Logo" class="navbar-brand-image" style="height: 90px; width: auto;" />
+          
+        </div>
+        <h2 class="auth-title">Create Account</h2>
+        <p class="auth-subtitle">Join the Kanun legal portal today</p>
+        <form onsubmit="doSignup(); return false;">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="form-group">
+                <label class="form-label">First Name</label>
+                <input type="text" class="form-control" placeholder="John" required />
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="form-group">
+                <label class="form-label">Last Name</label>
+                <input type="text" class="form-control" placeholder="Doe" required />
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control" id="signupEmail" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="form-group">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" placeholder="+1 (555) 000-0000" />
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="form-group">
+                <label class="form-label">Password</label>
+                <div class="input-group">
+                  <input type="password" class="form-control" id="signupPassword" placeholder="Create strong password" oninput="updateStrength('signup')" required />
+                  <button class="password-toggle" type="button" onclick="togglePass('signupPassword')">
+                    <i class="bi bi-eye" id="signupEyeIcon"></i>
+                  </button>
+                </div>
+                <div class="strength-bars">
+                  <div id="signupStr1" class="strength-bar"></div>
+                  <div id="signupStr2" class="strength-bar"></div>
+                  <div id="signupStr3" class="strength-bar"></div>
+                  <div id="signupStr4" class="strength-bar"></div>
+                </div>
+                <p id="signupStrLabel" class="strength-label"></p>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="form-group">
+                <label class="form-label">Confirm Password</label>
+                <input type="password" class="form-control" placeholder="Repeat password" required />
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label fw-500">Select Your Role</label>
+            <div class="role-selector">
+              <div class="role-option" id="srole-client" onclick="selectSignupRole('client')">
+                <div class="role-icon"><i class="bi bi-person"></i></div>
+                <div><strong>Client</strong><p class="small text-muted mb-0">I need legal representation</p></div>
+              </div>
+              <div class="role-option" id="srole-attorney" onclick="selectSignupRole('attorney')">
+                <div class="role-icon"><i class="bi bi-briefcase"></i></div>
+                <div><strong>Attorney</strong><p class="small text-muted mb-0">I am a legal professional</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <div class="checkbox-wrapper">
+              <input type="checkbox" class="form-check-input" id="termsCheck" required />
+              <label class="form-check-label small" for="termsCheck">I agree to the <a href="#" class="terms-link">Terms of Service</a> and <a href="#" class="terms-link">Privacy Policy</a></label>
+            </div>
+          </div>
+          <button class="btn btn-gold btn-lg" type="submit" onclick="doSignup()">Create Account <i class="bi bi-arrow-right ms-2"></i></button>
+        </form>
+        <div class="auth-footer">
+          <p class="small text-muted mb-0">Already have an account? <a href="#" onclick="showPage('login')">Sign In</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== CLIENT DASHBOARD ============================== -->
+<div id="page-dashboard-client" class="page d-none">
+  <div class="dashboard-layout">
+     <div class="sidebar-overlay"></div>
+    <div class="dash-sidebar">
+      <a href="dashboard-client.html" class="dash-brand" onclick="location.href='dashboard-client.html'"><img src="logo1.webp" alt="Stackly Logo" class="gold-logo" style="height: 30px; width: auto;" /></a>
+      <div class="dash-user-info"><div class="dash-avatar">CL</div><div><span class="dash-username" id="dashClientName">Client User</span><span class="dash-role-badge client">Client</span></div></div>
+      <nav class="dash-nav">
+        <a href="#" class="dash-nav-item active" data-target="dashboard"><i class="bi bi-grid-1x2"></i>Dashboard</a>
+        <a href="#" class="dash-nav-item" data-target="cases"><i class="bi bi-folder2-open"></i>My Cases</a>
+        <a href="#" class="dash-nav-item" data-target="documents"><i class="bi bi-file-earmark-text"></i>Documents</a>
+        <a href="#" class="dash-nav-item" data-target="appointments"><i class="bi bi-calendar3"></i>Appointments</a>
+        <a href="#" class="dash-nav-item" data-target="messages"><i class="bi bi-chat-dots"></i>Messages</a>
+        <a href="#" class="dash-nav-item" data-target="billing"><i class="bi bi-credit-card"></i>Billing</a>
+        <a href="#" class="dash-nav-item" data-target="settings"><i class="bi bi-gear"></i>Settings</a>
+      </nav>
+      <button class="dash-logout" onclick="logout()"><i class="bi bi-box-arrow-right me-2"></i>Logout</button>
+    </div>
+    <div class="dash-main">
+      <div class="dash-header"><h4 class="mb-0">Client Portal</h4><p class="text-muted small mb-0">Welcome back! Here's your case overview.</p></div>
+      
+      <!-- Dashboard Section -->
+      <div class="dash-content client-section" id="client-section-dashboard">
+        <div class="row g-3 mb-4">
+          <div class="col-6 col-md-3"><div class="dash-stat active-cases"><div class="ds-icon"><i class="bi bi-folder2"></i></div><div><span class="ds-num">3</span><span class="ds-label">Active Cases</span></div></div></div>
+          <div class="col-6 col-md-3"><div class="dash-stat pending-docs"><div class="ds-icon"><i class="bi bi-file-earmark-arrow-up"></i></div><div><span class="ds-num">5</span><span class="ds-label">Documents Due</span></div></div></div>
+          <div class="col-6 col-md-3"><div class="dash-stat upcoming-apt"><div class="ds-icon"><i class="bi bi-calendar-check"></i></div><div><span class="ds-num">2</span><span class="ds-label">Upcoming Meetings</span></div></div></div>
+          <div class="col-6 col-md-3"><div class="dash-stat msgs"><div class="ds-icon"><i class="bi bi-chat-dots"></i></div><div><span class="ds-num">7</span><span class="ds-label">Unread Messages</span></div></div></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="dash-card">
+              <h6 class="dash-card-title">My Active Cases</h6>
+              <table class="table table-hover"><thead><tr><th>Case #</th><th>Type</th><th>Attorney</th><th>Status</th></tr></thead><tbody>
+                <tr><td>#K-2024-001</td><td>Corporate</td><td>J. Richardson</td><td><span class="status-badge active">Active</span></td></tr>
+                <tr><td>#K-2024-002</td><td>Real Estate</td><td>E. Lawson</td><td><span class="status-badge review">Under Review</span></td></tr>
+                <tr><td>#K-2024-003</td><td>Immigration</td><td>D. Kumar</td><td><span class="status-badge pending">Pending</span></td></tr>
+              </tbody></table>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Upcoming Appointments</h6>
+              <div class="apt-item"><div class="apt-date"><span class="apt-day">15</span><span class="apt-month">JAN</span></div><div><p class="mb-0 small fw-500">Case Review Meeting</p><p class="mb-0 small text-muted">J. Richardson · 10:00 AM</p></div></div>
+              <div class="apt-item"><div class="apt-date"><span class="apt-day">22</span><span class="apt-month">JAN</span></div><div><p class="mb-0 small fw-500">Document Signing</p><p class="mb-0 small text-muted">E. Lawson · 2:00 PM</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- My Cases Section -->
+      <div class="dash-content client-section d-none" id="client-section-cases">
+        <div class="row g-4">
+          <div class="col-lg-12">
+            <div class="dash-card">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h6 class="dash-card-title mb-0">Active and Past Legal Matters</h6>
+                <button class="btn btn-gold btn-sm" onclick="location.href='error.html'"><i class="bi bi-plus-lg me-1"></i> Request Case Review</button>
+              </div>
+              <table class="table table-hover align-middle">
+                <thead>
+                  <tr>
+                    <th>Case ID</th>
+                    <th>Practice Area</th>
+                    <th>Lead Counsel</th>
+                    <th>Opened Date</th>
+                    <th>Next Milestone</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>#K-2024-001</td>
+                    <td><strong>Corporate Law</strong></td>
+                    <td>James Richardson</td>
+                    <td>Jan 12, 2024</td>
+                    <td>Contract Execution</td>
+                    <td><span class="status-badge active">Active</span></td>
+                    <td><button class="btn btn-outline-dark btn-xs" onclick="location.href='error.html'">View File</button></td>
+                  </tr>
+                  <tr>
+                    <td>#K-2024-002</td>
+                    <td><strong>Real Estate</strong></td>
+                    <td>Emma Lawson</td>
+                    <td>Mar 20, 2024</td>
+                    <td>Deed Registration</td>
+                    <td><span class="status-badge review">Under Review</span></td>
+                    <td><button class="btn btn-outline-dark btn-xs" onclick="location.href='error.html'">View File</button></td>
+                  </tr>
+                  <tr>
+                    <td>#K-2024-003</td>
+                    <td><strong>Immigration</strong></td>
+                    <td>David Kumar</td>
+                    <td>Jul 05, 2024</td>
+                    <td>Biometrics Appointment</td>
+                    <td><span class="status-badge pending">Pending</span></td>
+                    <td><button class="btn btn-outline-dark btn-xs" onclick="location.href='error.html'">View File</button></td>
+                  </tr>
+                  <tr>
+                    <td>#K-2023-145</td>
+                    <td><strong>Family Law</strong></td>
+                    <td>Sarah Mitchell</td>
+                    <td>Sep 10, 2023</td>
+                    <td>Settlement Signed</td>
+                    <td><span class="status-badge closed">Closed</span></td>
+                    <td><button class="btn btn-outline-dark btn-xs" onclick="location.href='error.html'">View Archive</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Documents Section -->
+      <div class="dash-content client-section d-none" id="client-section-documents">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="dash-card">
+              <h6 class="dash-card-title">My Document Folders</h6>
+              <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                  <thead>
+                    <tr>
+                      <th>Document Name</th>
+                      <th>Category</th>
+                      <th>Last Modified</th>
+                      <th>Size</th>
+                      <th>Status</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><i class="bi bi-file-earmark-pdf text-danger me-2"></i>Corporate_NDA_Draft.pdf</td>
+                      <td>Corporate</td>
+                      <td>Yesterday</td>
+                      <td>1.2 MB</td>
+                      <td><span class="badge bg-warning text-dark">Needs Signature</span></td>
+                      <td>
+                        <button class="btn btn-xs btn-gold me-1" onclick="location.href='error.html'">Sign</button>
+                        <button class="btn btn-xs btn-outline-dark" onclick="location.href='error.html'"><i class="bi bi-download"></i></button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><i class="bi bi-file-earmark-pdf text-danger me-2"></i>Property_Deed_Signed.pdf</td>
+                      <td>Real Estate</td>
+                      <td>May 28, 2026</td>
+                      <td>4.5 MB</td>
+                      <td><span class="badge bg-success">Signed</span></td>
+                      <td>
+                        <button class="btn btn-xs btn-outline-dark" onclick="location.href='error.html'"><i class="bi bi-download"></i></button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><i class="bi bi-file-earmark-word text-primary me-2"></i>Visa_Application_Evidence.docx</td>
+                      <td>Immigration</td>
+                      <td>May 10, 2026</td>
+                      <td>840 KB</td>
+                      <td><span class="badge bg-secondary">Draft</span></td>
+                      <td>
+                        <button class="btn btn-xs btn-outline-dark me-1" onclick="location.href='error.html'"><i class="bi bi-pencil"></i></button>
+                        <button class="btn btn-xs btn-outline-dark" onclick="location.href='error.html'"><i class="bi bi-download"></i></button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><i class="bi bi-file-earmark-pdf text-danger me-2"></i>Retainer_Agreement_Kanun.pdf</td>
+                      <td>Billing</td>
+                      <td>Jan 12, 2024</td>
+                      <td>320 KB</td>
+                      <td><span class="badge bg-success">Signed</span></td>
+                      <td>
+                        <button class="btn btn-xs btn-outline-dark" onclick="location.href='error.html'"><i class="bi bi-download"></i></button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Upload New Document</h6>
+              <div class="upload-zone text-center p-4 border border-dashed rounded-3" style="border-color: #ccc; border-style: dashed; border-width: 2px;">
+                <i class="bi bi-cloud-arrow-up text-gold fs-1 mb-3"></i>
+                <h6>Drag & drop files here</h6>
+                <p class="text-muted small">Supports PDF, DOCX, PNG up to 10MB</p>
+                <input type="file" id="clientDocUpload" class="d-none" />
+                <button class="btn btn-dark btn-sm mt-2" onclick="location.href='error.html'">Browse Files</button>
+              </div>
+              <div class="mt-4">
+                <h6>Document Guidelines</h6>
+                <p class="text-muted small mb-0">Ensure all uploaded court forms are signed and scanned in high resolution. Unclear documents may delay case processing times.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Appointments Section -->
+      <div class="dash-content client-section d-none" id="client-section-appointments">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Schedule of Meetings & Hearings</h6>
+              <div class="timeline">
+                <div class="mb-4 p-3 border-start border-gold border-4 bg-light rounded" style="border-left-width: 4px !important; border-left-color: var(--gold) !important;">
+                  <div class="d-flex justify-content-between">
+                    <span class="badge bg-gold text-dark mb-2">Upcoming</span>
+                    <span class="text-muted small"><i class="bi bi-clock me-1"></i> 10:00 AM (1hr)</span>
+                  </div>
+                  <h5>Case Review & Contract Signing</h5>
+                  <p class="text-muted small mb-1">With <strong>James Richardson</strong> (Corporate Law)</p>
+                  <p class="text-muted small mb-0"><i class="bi bi-geo-alt me-1"></i> Kanun NY Office - Room 402 / Zoom option available</p>
+                  <div class="mt-2">
+                    <button class="btn btn-xs btn-outline-dark me-1" onclick="location.href='error.html'">Add to Calendar</button>
+                    <button class="btn btn-xs btn-outline-danger" onclick="location.href='error.html'">Reschedule</button>
+                  </div>
+                </div>
+                <div class="mb-4 p-3 border-start border-secondary border-4 bg-light rounded" style="border-left-width: 4px !important; border-left-color: #6c757d !important;">
+                  <div class="d-flex justify-content-between">
+                    <span class="badge bg-secondary text-light mb-2">Upcoming</span>
+                    <span class="text-muted small"><i class="bi bi-clock me-1"></i> 2:00 PM (30m)</span>
+                  </div>
+                  <h5>Document Signature Review</h5>
+                  <p class="text-muted small mb-1">With <strong>Emma Lawson</strong> (Real Estate Law)</p>
+                  <p class="text-muted small mb-0"><i class="bi bi-telephone me-1"></i> Phone Consultation</p>
+                  <div class="mt-2">
+                    <button class="btn btn-xs btn-outline-dark me-1" onclick="location.href='error.html'">Add to Calendar</button>
+                    <button class="btn btn-xs btn-outline-danger" onclick="location.href='error.html'">Reschedule</button>
+                  </div>
+                </div>
+                <div class="p-3 border-start border-dark border-4 bg-light rounded opacity-75" style="border-left-width: 4px !important; border-left-color: #343a40 !important;">
+                  <div class="d-flex justify-content-between">
+                    <span class="badge bg-dark text-light mb-2">Past</span>
+                    <span class="text-muted small">Jan 12, 2024</span>
+                  </div>
+                  <h5>Initial Case Consultation</h5>
+                  <p class="text-muted small mb-0">With <strong>Sarah Mitchell</strong> (General Intake)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Book a New Session</h6>
+              <form onsubmit="location.href='error.html'; return false;">
+                <div class="mb-3">
+                  <label class="form-label small">Choose Attorney</label>
+                  <select class="form-select form-select-sm" required>
+                    <option value="">Select Counsel</option>
+                    <option value="james">James Richardson (Corporate)</option>
+                    <option value="sarah">Sarah Mitchell (Family)</option>
+                    <option value="david">David Kumar (Immigration)</option>
+                    <option value="emma">Emma Lawson (Real Estate)</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label small">Preferred Date</label>
+                  <input type="date" class="form-control form-control-sm" required />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label small">Preferred Timeframe</label>
+                  <select class="form-select form-select-sm" required>
+                    <option value="morning">Morning (9 AM - 12 PM)</option>
+                    <option value="afternoon">Afternoon (12 PM - 4 PM)</option>
+                    <option value="evening">Late Afternoon (4 PM - 6 PM)</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label small">Meeting Format</label>
+                  <select class="form-select form-select-sm" required>
+                    <option value="video">Video Conference (Zoom/Meet)</option>
+                    <option value="phone">Phone Call</option>
+                    <option value="office">In-Person Office Visit</option>
+                  </select>
+                </div>
+                <button type="submit" class="btn btn-gold btn-sm w-100">Request Appointment</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Messages Section -->
+      <div class="dash-content client-section d-none" id="client-section-messages">
+        <div class="row g-4">
+          <div class="col-lg-12">
+            <div class="dash-card p-0 overflow-hidden" style="min-height: 500px; display: flex;">
+              <!-- Thread list -->
+              <div class="border-end" style="width: 300px; display: flex; flex-direction: column;">
+                <div class="p-3 border-bottom">
+                  <input type="text" class="form-control form-control-sm" placeholder="Search messages..." />
+                </div>
+                <div class="flex-grow-1 overflow-auto">
+                  <div class="p-3 border-bottom bg-light d-flex align-items-center gap-2" style="cursor:pointer;">
+                    <div class="dash-avatar adm-av text-xs" style="width: 32px; height: 32px; font-size: 0.75rem;">JR</div>
+                    <div class="flex-grow-1 min-w-0">
+                      <div class="d-flex justify-content-between align-items-baseline">
+                        <strong class="small text-truncate">James Richardson</strong>
+                        <span class="text-muted" style="font-size: 0.65rem;">10:14 AM</span>
+                      </div>
+                      <p class="mb-0 text-muted small text-truncate">Review the NDA and let me know...</p>
+                    </div>
+                  </div>
+                  <div class="p-3 border-bottom d-flex align-items-center gap-2" style="cursor:pointer;">
+                    <div class="dash-avatar att-av text-xs" style="width: 32px; height: 32px; font-size: 0.75rem;">EL</div>
+                    <div class="flex-grow-1 min-w-0">
+                      <div class="d-flex justify-content-between align-items-baseline">
+                        <strong class="small text-truncate">Emma Lawson</strong>
+                        <span class="text-muted" style="font-size: 0.65rem;">Yesterday</span>
+                      </div>
+                      <p class="mb-0 text-muted small text-truncate">Deed filing has been completed successfully.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Chat content -->
+              <div class="flex-grow-1 d-flex flex-column">
+                <div class="p-3 border-bottom d-flex align-items-center justify-content-between">
+                  <div>
+                    <h6 class="mb-0">James Richardson</h6>
+                    <span class="text-success small"><i class="bi bi-circle-fill" style="font-size:0.5rem; color:#28a745;"></i> Active Now</span>
+                  </div>
+                  <button class="btn btn-outline-dark btn-xs" onclick="location.href='error.html'"><i class="bi bi-telephone"></i> Call Counsel</button>
+                </div>
+                <div class="flex-grow-1 p-3 overflow-auto" style="background: #f8f9fb; min-height: 320px;">
+                  <div class="d-flex gap-2 mb-3">
+                    <div class="dash-avatar adm-av text-xs" style="width: 28px; height: 28px; font-size: 0.75rem; flex-shrink: 0;">JR</div>
+                    <div class="bg-white p-2 rounded border" style="max-width: 70%;">
+                      <p class="mb-0 small">Hello, I have uploaded the draft NDA for your corporate restructuring case. Please download it, review the terms, and execute the signature at your earliest convenience.</p>
+                      <span class="text-muted block text-end" style="font-size: 0.65rem;">10:12 AM</span>
+                    </div>
+                  </div>
+                  <div class="d-flex gap-2 justify-content-end mb-3">
+                    <div class="bg-gold text-dark p-2 rounded" style="max-width: 70%;">
+                      <p class="mb-0 small">Perfect, thank you James! I will read it over this morning and sign it by noon.</p>
+                      <span class="text-dark block text-end opacity-75" style="font-size: 0.65rem;">10:13 AM</span>
+                    </div>
+                  </div>
+                  <div class="d-flex gap-2 mb-3">
+                    <div class="dash-avatar adm-av text-xs" style="width: 28px; height: 28px; font-size: 0.75rem; flex-shrink: 0;">JR</div>
+                    <div class="bg-white p-2 rounded border" style="max-width: 70%;">
+                      <p class="mb-0 small">Sounds excellent. Let me know if you have any questions on Clause 4.</p>
+                      <span class="text-muted block text-end" style="font-size: 0.65rem;">10:14 AM</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-3 border-top bg-white">
+                  <form onsubmit="location.href='error.html'; return false;" class="d-flex gap-2">
+                    <input type="text" class="form-control form-control-sm" placeholder="Write secure message to James Richardson..." required />
+                    <button class="btn btn-gold btn-sm"><i class="bi bi-send"></i></button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Billing Section -->
+      <div class="dash-content client-section d-none" id="client-section-billing">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Recent Invoices</h6>
+              <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                  <thead>
+                    <tr>
+                      <th>Invoice #</th>
+                      <th>Service Description</th>
+                      <th>Amount</th>
+                      <th>Issued Date</th>
+                      <th>Due Date</th>
+                      <th>Status</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>#INV-2026-089</td>
+                      <td>Monthly Retainer - Corporate Law</td>
+                      <td>$1,500.00</td>
+                      <td>Jun 01, 2026</td>
+                      <td>Jun 15, 2026</td>
+                      <td><span class="badge bg-danger">Unpaid</span></td>
+                      <td><button class="btn btn-xs btn-gold" onclick="location.href='error.html'">Pay Now</button></td>
+                    </tr>
+                    <tr>
+                      <td>#INV-2026-042</td>
+                      <td>Real Estate Consultation & Filing</td>
+                      <td>$850.00</td>
+                      <td>May 10, 2026</td>
+                      <td>May 24, 2026</td>
+                      <td><span class="badge bg-success">Paid</span></td>
+                      <td><button class="btn btn-xs btn-outline-dark" onclick="location.href='error.html'"><i class="bi bi-file-earmark-pdf"></i> Receipt</button></td>
+                    </tr>
+                    <tr>
+                      <td>#INV-2024-001</td>
+                      <td>Initial Intake Consultation Fee</td>
+                      <td>$250.00</td>
+                      <td>Jan 12, 2024</td>
+                      <td>Jan 26, 2024</td>
+                      <td><span class="badge bg-success">Paid</span></td>
+                      <td><button class="btn btn-xs btn-outline-dark" onclick="location.href='error.html'"><i class="bi bi-file-earmark-pdf"></i> Receipt</button></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Financial Summary</h6>
+              <div class="p-3 bg-light rounded mb-3 text-center">
+                <span class="text-muted small block">Total Outstanding Balance</span>
+                <h2 class="text-danger mt-1">$1,500.00</h2>
+              </div>
+              <div class="p-3 bg-light rounded mb-4 text-center">
+                <span class="text-muted small block">Active Retainer Account</span>
+                <h4 class="text-success mt-1">$5,000.00</h4>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-gold btn-sm" onclick="location.href='error.html'"><i class="bi bi-credit-card me-2"></i>Add Payment Method</button>
+                <button class="btn btn-outline-dark btn-sm" onclick="location.href='error.html'"><i class="bi bi-download me-2"></i>Download Statement (PDF)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Settings Section -->
+      <div class="dash-content client-section d-none" id="client-section-settings">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Profile Settings</h6>
+              <form onsubmit="location.href='error.html'; return false;">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label small">First Name</label>
+                    <input type="text" class="form-control form-control-sm" value="Client" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small">Last Name</label>
+                    <input type="text" class="form-control form-control-sm" value="User" required />
+                  </div>
+                  <div class="col-md-12">
+                    <label class="form-label small">Email Address</label>
+                    <input type="email" class="form-control form-control-sm" value="client@kanun.com" readonly />
+                  </div>
+                  <div class="col-md-12">
+                    <label class="form-label small">Phone Number</label>
+                    <input type="tel" class="form-control form-control-sm" value="+1 (555) 123-4567" required />
+                  </div>
+                  <div class="col-md-12">
+                    <button type="submit" class="btn btn-gold btn-sm">Save Changes</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="dash-card mb-3">
+              <h6 class="dash-card-title">Security & Password</h6>
+              <form onsubmit="location.href='error.html'; return false;">
+                <div class="mb-3">
+                  <label class="form-label small">Current Password</label>
+                  <input type="password" class="form-control form-control-sm" required />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label small">New Password</label>
+                  <input type="password" class="form-control form-control-sm" required />
+                </div>
+                <button type="submit" class="btn btn-dark btn-sm w-100">Update Password</button>
+              </form>
+            </div>
+            <div class="dash-card">
+              <h6 class="dash-card-title">Communication Preferences</h6>
+              <div class="form-check form-switch mb-2">
+                <input class="form-check-input" type="checkbox" id="emailNotif" checked />
+                <label class="form-check-label small" for="emailNotif">Email notifications</label>
+              </div>
+              <div class="form-check form-switch mb-2">
+                <input class="form-check-input" type="checkbox" id="smsNotif" checked />
+                <label class="form-check-label small" for="smsNotif">SMS case alerts</label>
+              </div>
+              <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="billingNotif" checked />
+                <label class="form-check-label small" for="billingNotif">Billing alerts</label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== ATTORNEY DASHBOARD ============================== -->
+<div id="page-dashboard-attorney" class="page d-none">
+  <div class="dashboard-layout">
+     <div class="sidebar-overlay"></div>
+    <div class="dash-sidebar attorney-sidebar">
+      <a href="dashboard-attorney.html" class="dash-brand" onclick="location.href='dashboard-attorney.html'"><img src="logo1.webp" alt="Stackly Logo" class="gold-logo" style="height: 30px; width: auto;" /></a>
+      <div class="dash-user-info"><div class="dash-avatar att-av">AT</div><div><span class="dash-username" id="dashAttorneyName">Attorney User</span><span class="dash-role-badge attorney">Attorney</span></div></div>
+      <nav class="dash-nav">
+        <a href="#" class="dash-nav-item active" data-target="dashboard"><i class="bi bi-grid-1x2"></i>Dashboard</a>
+        <a href="#" class="dash-nav-item" data-target="clients"><i class="bi bi-people"></i>My Clients</a>
+        <a href="#" class="dash-nav-item" data-target="cases"><i class="bi bi-folder2-open"></i>Cases</a>
+        <a href="#" class="dash-nav-item" data-target="calendar"><i class="bi bi-calendar3"></i>Calendar</a>
+        <a href="#" class="dash-nav-item" data-target="messages"><i class="bi bi-chat-dots"></i>Messages</a>
+        <a href="#" class="dash-nav-item" data-target="documents"><i class="bi bi-file-earmark-text"></i>Documents</a>
+        <a href="#" class="dash-nav-item" data-target="reports"><i class="bi bi-bar-chart"></i>Reports</a>
+        <a href="#" class="dash-nav-item" data-target="settings"><i class="bi bi-gear"></i>Settings</a>
+      </nav>
+      <button class="dash-logout" onclick="logout()"><i class="bi bi-box-arrow-right me-2"></i>Logout</button>
+    </div>
+    <div class="dash-main">
+      <div class="dash-header"><h4 class="mb-0">Attorney Portal</h4><p class="text-muted small mb-0">Manage your clients, cases and schedule.</p></div>
+      
+      <!-- Dashboard Section -->
+      <div class="dash-content attorney-section" id="attorney-section-dashboard">
+        <div class="row g-3 mb-4">
+          <div class="col-6 col-md-3"><div class="dash-stat att-total"><div class="ds-icon"><i class="bi bi-people"></i></div><div><span class="ds-num">24</span><span class="ds-label">Total Clients</span></div></div></div>
+          <div class="col-6 col-md-3"><div class="dash-stat att-active"><div class="ds-icon"><i class="bi bi-folder2"></i></div><div><span class="ds-num">12</span><span class="ds-label">Active Cases</span></div></div></div>
+          <div class="col-6 col-md-3"><div class="dash-stat att-court"><div class="ds-icon"><i class="bi bi-calendar-event"></i></div><div><span class="ds-num">4</span><span class="ds-label">Court Dates</span></div></div></div>
+          <div class="col-6 col-md-3"><div class="dash-stat att-billing"><div class="ds-icon"><i class="bi bi-currency-dollar"></i></div><div><span class="ds-num">$48K</span><span class="ds-label">Billed This Month</span></div></div></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Active Cases</h6>
+              <table class="table table-hover"><thead><tr><th>Client</th><th>Case Type</th><th>Court Date</th><th>Status</th></tr></thead><tbody>
+                <tr><td>Michael Johnson</td><td>Corporate</td><td>Feb 15, 2025</td><td><span class="status-badge active">Active</span></td></tr>
+                <tr><td>Amanda Lewis</td><td>Family</td><td>Feb 20, 2025</td><td><span class="status-badge review">In Progress</span></td></tr>
+                <tr><td>Robert Chen</td><td>Real Estate</td><td>Mar 5, 2025</td><td><span class="status-badge pending">Pending</span></td></tr>
+                <tr><td>Sarah Williams</td><td>Criminal</td><td>Mar 12, 2025</td><td><span class="status-badge active">Active</span></td></tr>
+              </tbody></table>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Today's Schedule</h6>
+              <div class="apt-item"><div class="apt-time">9:00</div><div><p class="mb-0 small fw-500">Client Consultation</p><p class="mb-0 small text-muted">M. Johnson · 1hr</p></div></div>
+              <div class="apt-item"><div class="apt-time">11:30</div><div><p class="mb-0 small fw-500">Deposition — Lewis</p><p class="mb-0 small text-muted">Downtown Court · 2hr</p></div></div>
+              <div class="apt-item"><div class="apt-time">14:00</div><div><p class="mb-0 small fw-500">Document Review</p><p class="mb-0 small text-muted">Office · 1.5hr</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- My Clients Section -->
+      <div class="dash-content attorney-section d-none" id="attorney-section-clients">
+        <div class="row g-4">
+          <div class="col-lg-12">
+            <div class="dash-card">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h6 class="dash-card-title mb-0">Client Directory</h6>
+                <button class="btn btn-gold btn-sm" onclick="location.href='error1.html'"><i class="bi bi-person-plus me-1"></i> Add New Client</button>
+              </div>
+              <table class="table table-hover align-middle">
+                <thead>
+                  <tr>
+                    <th>Client Name</th>
+                    <th>Email Address</th>
+                    <th>Phone</th>
+                    <th>Active Cases</th>
+                    <th>Last Active</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Michael Johnson</strong></td>
+                    <td>m.johnson@techcorp.com</td>
+                    <td>+1 (555) 019-2834</td>
+                    <td>1 (Corporate Restructuring)</td>
+                    <td>2 hours ago</td>
+                    <td>
+                      <button class="btn btn-xs btn-outline-dark me-1" onclick="location.href='error1.html'">Profile</button>
+                      <button class="btn btn-xs btn-gold" onclick="location.href='error1.html'">Message</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>Amanda Lewis</strong></td>
+                    <td>amanda.l@lewis-estates.org</td>
+                    <td>+1 (555) 043-9812</td>
+                    <td>1 (Estate Dispute Settlement)</td>
+                    <td>Yesterday</td>
+                    <td>
+                      <button class="btn btn-xs btn-outline-dark me-1" onclick="location.href='error1.html'">Profile</button>
+                      <button class="btn btn-xs btn-gold" onclick="location.href='error1.html'">Message</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>Robert Chen</strong></td>
+                    <td>robert.chen@ch-global.com</td>
+                    <td>+1 (555) 012-7645</td>
+                    <td>1 (Commercial Property Purchase)</td>
+                    <td>3 days ago</td>
+                    <td>
+                      <button class="btn btn-xs btn-outline-dark me-1" onclick="location.href='error1.html'">Profile</button>
+                      <button class="btn btn-xs btn-gold" onclick="location.href='error1.html'">Message</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>Sarah Williams</strong></td>
+                    <td>s.williams@williams-def.com</td>
+                    <td>+1 (555) 098-4321</td>
+                    <td>1 (Criminal Defense Representation)</td>
+                    <td>May 30, 2026</td>
+                    <td>
+                      <button class="btn btn-xs btn-outline-dark me-1" onclick="location.href='error1.html'">Profile</button>
+                      <button class="btn btn-xs btn-gold" onclick="location.href='error1.html'">Message</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cases Section -->
+      <div class="dash-content attorney-section d-none" id="attorney-section-cases">
+        <div class="row g-4">
+          <div class="col-lg-12">
+            <div class="dash-card">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h6 class="dash-card-title mb-0">Assigned Cases & Matters</h6>
+                <div class="d-flex gap-2">
+                  <input type="text" class="form-control form-control-sm" placeholder="Search cases..." style="width:200px;" />
+                  <button class="btn btn-dark btn-sm" onclick="location.href='error1.html'"><i class="bi bi-filter"></i> Filter</button>
+                </div>
+              </div>
+              <table class="table table-hover align-middle">
+                <thead>
+                  <tr>
+                    <th>Case ID</th>
+                    <th>Client</th>
+                    <th>Type</th>
+                    <th>Next Hearing Date</th>
+                    <th>Status</th>
+                    <th>Caseload Weight</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>#K-2024-001</td>
+                    <td>Michael Johnson</td>
+                    <td><strong>Corporate</strong></td>
+                    <td>Feb 15, 2025</td>
+                    <td><span class="status-badge active">Active</span></td>
+                    <td>Medium</td>
+                    <td><button class="btn btn-xs btn-outline-dark" onclick="location.href='error1.html'">Manage</button></td>
+                  </tr>
+                  <tr>
+                    <td>#K-2024-002</td>
+                    <td>Amanda Lewis</td>
+                    <td><strong>Family</strong></td>
+                    <td>Feb 20, 2025</td>
+                    <td><span class="status-badge review">In Progress</span></td>
+                    <td>High</td>
+                    <td><button class="btn btn-xs btn-outline-dark" onclick="location.href='error1.html'">Manage</button></td>
+                  </tr>
+                  <tr>
+                    <td>#K-2024-003</td>
+                    <td>Robert Chen</td>
+                    <td><strong>Real Estate</strong></td>
+                    <td>Mar 05, 2025</td>
+                    <td><span class="status-badge pending">Pending</span></td>
+                    <td>Low</td>
+                    <td><button class="btn btn-xs btn-outline-dark" onclick="location.href='error1.html'">Manage</button></td>
+                  </tr>
+                  <tr>
+                    <td>#K-2024-004</td>
+                    <td>Sarah Williams</td>
+                    <td><strong>Criminal</strong></td>
+                    <td>Mar 12, 2025</td>
+                    <td><span class="status-badge active">Active</span></td>
+                    <td>High</td>
+                    <td><button class="btn btn-xs btn-outline-dark" onclick="location.href='error1.html'">Manage</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Calendar Section -->
+      <div class="dash-content attorney-section d-none" id="attorney-section-calendar">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="dash-card">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h6 class="dash-card-title mb-0">Upcoming Hearings & Depositions</h6>
+                <button class="btn btn-gold btn-sm" onclick="location.href='error1.html'"><i class="bi bi-calendar-plus me-1"></i> Add Event</button>
+              </div>
+              <div class="timeline">
+                <div class="mb-4 p-3 border-start border-danger border-4 bg-light rounded" style="border-left-width: 4px !important; border-left-color: #dc3545 !important;">
+                  <div class="d-flex justify-content-between">
+                    <span class="badge bg-danger text-light mb-2">Court Hearing</span>
+                    <span class="text-muted small"><i class="bi bi-clock me-1"></i> 09:30 AM</span>
+                  </div>
+                  <h5>Preliminary Hearing: State v. Williams</h5>
+                  <p class="text-muted small mb-1">Client: <strong>Sarah Williams</strong> | Criminal Defense</p>
+                  <p class="text-muted small mb-0"><i class="bi bi-geo-alt me-1"></i> NY County Supreme Court - Courtroom 301</p>
+                </div>
+                <div class="mb-4 p-3 border-start border-warning border-4 bg-light rounded" style="border-left-width: 4px !important; border-left-color: #ffc107 !important;">
+                  <div class="d-flex justify-content-between">
+                    <span class="badge bg-warning text-dark mb-2">Deposition</span>
+                    <span class="text-muted small"><i class="bi bi-clock me-1"></i> 11:30 AM</span>
+                  </div>
+                  <h5>Deposition Session - Lewis Estate</h5>
+                  <p class="text-muted small mb-1">Client: <strong>Amanda Lewis</strong> | Estate Dispute</p>
+                  <p class="text-muted small mb-0"><i class="bi bi-geo-alt me-1"></i> Downtown Deposition Offices - Conf Room B</p>
+                </div>
+                <div class="p-3 border-start border-primary border-4 bg-light rounded" style="border-left-width: 4px !important; border-left-color: #0d6efd !important;">
+                  <div class="d-flex justify-content-between">
+                    <span class="badge bg-primary text-light mb-2">Consultation</span>
+                    <span class="text-muted small"><i class="bi bi-clock me-1"></i> 02:00 PM</span>
+                  </div>
+                  <h5>Client Consultation: Tech Corp Restructuring</h5>
+                  <p class="text-muted small mb-0">Client: <strong>Michael Johnson</strong> | Corporate Counsel</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Calendar Sync</h6>
+              <div class="mb-3">
+                <span class="text-muted small">Linked Accounts</span>
+                <div class="d-flex align-items-center justify-content-between p-2 mt-2 bg-light rounded">
+                  <span class="small"><i class="bi bi-google text-primary me-2"></i> Google Calendar</span>
+                  <span class="badge bg-success">Active</span>
+                </div>
+                <div class="d-flex align-items-center justify-content-between p-2 mt-2 bg-light rounded">
+                  <span class="small"><i class="bi bi-windows text-info me-2"></i> Outlook Calendar</span>
+                  <span class="badge bg-secondary">Sync Off</span>
+                </div>
+              </div>
+              <button class="btn btn-outline-dark btn-sm w-100" onclick="location.href='error1.html'"><i class="bi bi-arrow-repeat me-2"></i>Sync Calendars Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Messages Section -->
+      <div class="dash-content attorney-section d-none" id="attorney-section-messages">
+        <div class="row g-4">
+          <div class="col-lg-12">
+            <div class="dash-card p-0 overflow-hidden" style="min-height: 500px; display: flex;">
+              <!-- Thread list -->
+              <div class="border-end" style="width: 300px; display: flex; flex-direction: column;">
+                <div class="p-3 border-bottom">
+                  <input type="text" class="form-control form-control-sm" placeholder="Search conversations..." />
+                </div>
+                <div class="flex-grow-1 overflow-auto">
+                  <div class="p-3 border-bottom bg-light d-flex align-items-center gap-2" style="cursor:pointer;">
+                    <div class="dash-avatar text-xs" style="width: 32px; height: 32px; font-size: 0.75rem; background:#c9a84c;">MJ</div>
+                    <div class="flex-grow-1 min-w-0">
+                      <div class="d-flex justify-content-between align-items-baseline">
+                        <strong class="small text-truncate">Michael Johnson</strong>
+                        <span class="text-muted" style="font-size: 0.65rem;">11:15 AM</span>
+                      </div>
+                      <p class="mb-0 text-muted small text-truncate">I uploaded the board resolutions as requested...</p>
+                    </div>
+                  </div>
+                  <div class="p-3 border-bottom d-flex align-items-center gap-2" style="cursor:pointer;">
+                    <div class="dash-avatar text-xs" style="width: 32px; height: 32px; font-size: 0.75rem; background:#2e7d32;">AL</div>
+                    <div class="flex-grow-1 min-w-0">
+                      <div class="d-flex justify-content-between align-items-baseline">
+                        <strong class="small text-truncate">Amanda Lewis</strong>
+                        <span class="text-muted" style="font-size: 0.65rem;">Yesterday</span>
+                      </div>
+                      <p class="mb-0 text-muted small text-truncate">Can we reschedule the deposition tomorrow?</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Chat content -->
+              <div class="flex-grow-1 d-flex flex-column">
+                <div class="p-3 border-bottom d-flex align-items-center justify-content-between">
+                  <div>
+                    <h6 class="mb-0">Michael Johnson</h6>
+                    <span class="text-success small"><i class="bi bi-circle-fill" style="font-size:0.5rem; color:#28a745;"></i> Active Now</span>
+                  </div>
+                  <button class="btn btn-outline-dark btn-xs" onclick="location.href='error1.html'"><i class="bi bi-telephone"></i> Call Client</button>
+                </div>
+                <div class="flex-grow-1 p-3 overflow-auto" style="background: #f8f9fb; min-height: 320px;">
+                  <div class="d-flex gap-2 mb-3">
+                    <div class="dash-avatar text-xs" style="width: 28px; height: 28px; font-size: 0.75rem; flex-shrink: 0; background:#c9a84c;">MJ</div>
+                    <div class="bg-white p-2 rounded border" style="max-width: 70%;">
+                      <p class="mb-0 small">Hi James, I uploaded the board resolutions for the corporate restructuring case. Please check if they look correct.</p>
+                      <span class="text-muted block text-end" style="font-size: 0.65rem;">11:12 AM</span>
+                    </div>
+                  </div>
+                  <div class="d-flex gap-2 justify-content-end mb-3">
+                    <div class="bg-gold text-dark p-2 rounded" style="max-width: 70%;">
+                      <p class="mb-0 small">Thanks Michael. I am reviewing them now. They seem correct, I'll update the final filing draft by end of day.</p>
+                      <span class="text-dark block text-end opacity-75" style="font-size: 0.65rem;">11:15 AM</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-3 border-top bg-white">
+                  <form onsubmit="location.href='error1.html'; return false;" class="d-flex gap-2">
+                    <input type="text" class="form-control form-control-sm" placeholder="Write secure message to Michael Johnson..." required />
+                    <button class="btn btn-gold btn-sm"><i class="bi bi-send"></i></button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Documents Section -->
+      <div class="dash-content attorney-section d-none" id="attorney-section-documents">
+        <div class="row g-4">
+          <div class="col-lg-12">
+            <div class="dash-card">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h6 class="dash-card-title mb-0">Document Approvals Queue</h6>
+                <button class="btn btn-gold btn-sm" onclick="location.href='error1.html'"><i class="bi bi-upload"></i> Upload Filing Draft</button>
+              </div>
+              <table class="table table-hover align-middle">
+                <thead>
+                  <tr>
+                    <th>Document Title</th>
+                    <th>Client</th>
+                    <th>Type</th>
+                    <th>Last Modified</th>
+                    <th>Approval Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><i class="bi bi-file-earmark-pdf text-danger me-2"></i>Board_Resolutions_TechCorp.pdf</td>
+                    <td>Michael Johnson</td>
+                    <td>Resolution Document</td>
+                    <td>3 hours ago</td>
+                    <td><span class="badge bg-warning text-dark">Needs Review</span></td>
+                    <td>
+                      <button class="btn btn-xs btn-gold me-1" onclick="location.href='error1.html'">Approve</button>
+                      <button class="btn btn-xs btn-outline-danger me-1" onclick="location.href='error1.html'">Reject</button>
+                      <button class="btn btn-xs btn-outline-dark" onclick="location.href='error1.html'"><i class="bi bi-download"></i></button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><i class="bi bi-file-earmark-pdf text-danger me-2"></i>Settlement_Agreement_Draft_V2.pdf</td>
+                    <td>Amanda Lewis</td>
+                    <td>Agreement Form</td>
+                    <td>Yesterday</td>
+                    <td><span class="badge bg-success">Approved</span></td>
+                    <td>
+                      <button class="btn btn-xs btn-outline-dark" onclick="location.href='error1.html'"><i class="bi bi-download"></i></button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><i class="bi bi-file-earmark-word text-primary me-2"></i>Motion_To_Dismiss_Draft.docx</td>
+                    <td>Sarah Williams</td>
+                    <td>Court Motion</td>
+                    <td>3 days ago</td>
+                    <td><span class="badge bg-secondary">Draft</span></td>
+                    <td>
+                      <button class="btn btn-xs btn-outline-dark me-1" onclick="location.href='error1.html'"><i class="bi bi-pencil"></i></button>
+                      <button class="btn btn-xs btn-outline-dark" onclick="location.href='error1.html'"><i class="bi bi-download"></i></button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reports Section -->
+      <div class="dash-content attorney-section d-none" id="attorney-section-reports">
+        <div class="row g-3 mb-4">
+          <div class="col-md-4">
+            <div class="dash-card text-center p-4">
+              <span class="text-muted small block">Billable Hours (This Month)</span>
+              <h2 class="text-gold mt-2">124.5 hrs</h2>
+              <span class="text-muted small block">Target: 140 hrs</span>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="dash-card text-center p-4">
+              <span class="text-muted small block">Amount Billed (YTD)</span>
+              <h2 class="text-success mt-2">$284,500.00</h2>
+              <span class="text-muted small block">Realized collection: 92%</span>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="dash-card text-center p-4">
+              <span class="text-muted small block">Client Retention Rate</span>
+              <h2 class="text-dark mt-2">98.2%</h2>
+              <span class="text-muted small block">Top 5% in Firm</span>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-12">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Case Win/Loss & Resolutions (YTD)</h6>
+              <table class="table table-hover align-middle">
+                <thead>
+                  <tr>
+                    <th>Practice Area</th>
+                    <th>Cases Resolved</th>
+                    <th>Won/Settled</th>
+                    <th>Dismissed/Lost</th>
+                    <th>Average Settlement Value</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Corporate Restructuring</td>
+                    <td>8</td>
+                    <td>8</td>
+                    <td>0</td>
+                    <td>$1.2M</td>
+                  </tr>
+                  <tr>
+                    <td>Family Law Settlements</td>
+                    <td>14</td>
+                    <td>12</td>
+                    <td>2</td>
+                    <td>$450K</td>
+                  </tr>
+                  <tr>
+                    <td>Commercial Property Closings</td>
+                    <td>5</td>
+                    <td>5</td>
+                    <td>0</td>
+                    <td>$3.8M</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Settings Section -->
+      <div class="dash-content attorney-section d-none" id="attorney-section-settings">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Attorney Professional Profile</h6>
+              <form onsubmit="location.href='error1.html'; return false;">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label small">First Name</label>
+                    <input type="text" class="form-control form-control-sm" value="Attorney" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small">Last Name</label>
+                    <input type="text" class="form-control form-control-sm" value="User" required />
+                  </div>
+                  <div class="col-md-12">
+                    <label class="form-label small">Bar Association Number</label>
+                    <input type="text" class="form-control form-control-sm" value="NY-BAR-987214" readonly />
+                  </div>
+                  <div class="col-md-12">
+                    <label class="form-label small">Office Extension</label>
+                    <input type="text" class="form-control form-control-sm" value="x402" required />
+                  </div>
+                  <div class="col-md-12">
+                    <label class="form-label small">Billing Hourly Rate ($)</label>
+                    <input type="number" class="form-control form-control-sm" value="450" required />
+                  </div>
+                  <div class="col-md-12">
+                    <button type="submit" class="btn btn-gold btn-sm">Save Profile Changes</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="dash-card mb-3">
+              <h6 class="dash-card-title">Professional Availability</h6>
+              <div class="form-check form-switch mb-2">
+                <input class="form-check-input" type="checkbox" id="acceptingClients" checked />
+                <label class="form-check-label small" for="acceptingClients">Accepting new clients</label>
+              </div>
+              <div class="form-check form-switch mb-2">
+                <input class="form-check-input" type="checkbox" id="outOfOffice" />
+                <label class="form-check-label small" for="outOfOffice">Out of office mode</label>
+              </div>
+            </div>
+            <div class="dash-card">
+              <h6 class="dash-card-title">Security & Credentials</h6>
+              <button class="btn btn-dark btn-sm w-100" onclick="location.href='error1.html'">Change Password</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== ADMIN DASHBOARD ============================== -->
+<div id="page-dashboard-admin" class="page d-none">
+  <div class="dashboard-layout">
+    <div class="dash-sidebar admin-sidebar">
+      <div class="dash-brand" onclick="location.href='dashboard-admin.html'"><img src="logo1.webp" alt="Stackly Logo" class="gold-logo" style="height: 30px; width: auto;" /></div>
+      <div class="dash-user-info"><div class="dash-avatar adm-av">AD</div><div><span class="dash-username" id="dashAdminName">Admin User</span><span class="dash-role-badge admin">Admin</span></div></div>
+      <nav class="dash-nav">
+        <a href="#" class="dash-nav-item active" data-target="dashboard"><i class="bi bi-grid-1x2"></i>Dashboard</a>
+        <a href="#" class="dash-nav-item" data-target="users"><i class="bi bi-people"></i>Users</a>
+        <a href="#" class="dash-nav-item" data-target="attorneys"><i class="bi bi-briefcase"></i>Attorneys</a>
+        <a href="#" class="dash-nav-item" data-target="cases"><i class="bi bi-folder2-open"></i>All Cases</a>
+        <a href="#" class="dash-nav-item" data-target="schedule"><i class="bi bi-calendar3"></i>Schedule</a>
+        <a href="#" class="dash-nav-item" data-target="analytics"><i class="bi bi-bar-chart"></i>Analytics</a>
+        <a href="#" class="dash-nav-item" data-target="billing"><i class="bi bi-currency-dollar"></i>Billing</a>
+        <a href="#" class="dash-nav-item" data-target="settings"><i class="bi bi-gear"></i>Settings</a>
+      </nav>
+      <button class="dash-logout" onclick="logout()"><i class="bi bi-box-arrow-right me-2"></i>Logout</button>
+    </div>
+    <div class="dash-main">
+      <div class="dash-header"><h4 class="mb-0">Admin Control Panel</h4><p class="text-muted small mb-0">Full firm management and oversight.</p></div>
+      
+      <!-- Dashboard Section -->
+      <div class="dash-content admin-section" id="admin-section-dashboard">
+        <div class="row g-3 mb-4">
+          <div class="col-6 col-md-3"><div class="dash-stat adm-clients"><div class="ds-icon"><i class="bi bi-people"></i></div><div><span class="ds-num">486</span><span class="ds-label">Total Clients</span></div></div></div>
+          <div class="col-6 col-md-3"><div class="dash-stat adm-attorneys"><div class="ds-icon"><i class="bi bi-briefcase"></i></div><div><span class="ds-num">52</span><span class="ds-label">Attorneys</span></div></div></div>
+          <div class="col-6 col-md-3"><div class="dash-stat adm-cases"><div class="ds-icon"><i class="bi bi-folder2"></i></div><div><span class="ds-num">134</span><span class="ds-label">Active Cases</span></div></div></div>
+          <div class="col-6 col-md-3"><div class="dash-stat adm-revenue"><div class="ds-icon"><i class="bi bi-graph-up-arrow"></i></div><div><span class="ds-num">$1.2M</span><span class="ds-label">Monthly Revenue</span></div></div></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Recent Case Activity</h6>
+              <table class="table table-hover table-sm"><thead><tr><th>Case #</th><th>Client</th><th>Attorney</th><th>Type</th><th>Status</th></tr></thead><tbody>
+                <tr><td>#K-2025-001</td><td>Tech Corp</td><td>J. Richardson</td><td>Corporate</td><td><span class="status-badge active">Active</span></td></tr>
+                <tr><td>#K-2025-002</td><td>A. Williams</td><td>S. Mitchell</td><td>Family</td><td><span class="status-badge review">Review</span></td></tr>
+                <tr><td>#K-2025-003</td><td>R. Patel</td><td>D. Kumar</td><td>Immigration</td><td><span class="status-badge pending">Pending</span></td></tr>
+                <tr><td>#K-2025-004</td><td>J. Adams</td><td>O. Parker</td><td>Criminal</td><td><span class="status-badge active">Active</span></td></tr>
+                <tr><td>#K-2025-005</td><td>M. Nguyen</td><td>T. Chen</td><td>Injury</td><td><span class="status-badge closed">Closed</span></td></tr>
+              </tbody></table>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="dash-card mb-3">
+              <h6 class="dash-card-title">Firm Performance</h6>
+              <div class="perf-item"><span class="small">Win Rate</span><div class="progress-bar-wrap"><div class="progress-fill" style="width:94%"></div></div><span class="small fw-500">94%</span></div>
+              <div class="perf-item"><span class="small">Client Satisfaction</span><div class="progress-bar-wrap"><div class="progress-fill" style="width:98%"></div></div><span class="small fw-500">98%</span></div>
+              <div class="perf-item"><span class="small">Cases Resolved</span><div class="progress-bar-wrap"><div class="progress-fill" style="width:76%"></div></div><span class="small fw-500">76%</span></div>
+            </div>
+            <div class="dash-card">
+              <h6 class="dash-card-title">Quick Actions</h6>
+              <div class="d-grid gap-2">
+                <button class="btn btn-outline-dark btn-sm" onclick="location.href='404.html'"><i class="bi bi-person-plus me-2"></i>Add New User</button>
+                <button class="btn btn-outline-dark btn-sm" onclick="location.href='404.html'"><i class="bi bi-folder-plus me-2"></i>Open New Case</button>
+                <button class="btn btn-gold btn-sm" onclick="location.href='404.html'"><i class="bi bi-download me-2"></i>Export Reports</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Users Section -->
+      <div class="dash-content admin-section d-none" id="admin-section-users">
+        <div class="row g-4">
+          <div class="col-lg-12">
+            <div class="dash-card">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h6 class="dash-card-title mb-0">System User Registries</h6>
+                <button class="btn btn-gold btn-sm" onclick="location.href='404.html'"><i class="bi bi-person-plus me-1"></i> Add New User</button>
+              </div>
+              <table class="table table-hover align-middle">
+                <thead>
+                  <tr>
+                    <th>User ID</th>
+                    <th>User Profile</th>
+                    <th>Email Address</th>
+                    <th>System Role</th>
+                    <th>Account Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>#USR-0048</td>
+                    <td><strong>Michael Johnson</strong></td>
+                    <td>m.johnson@techcorp.com</td>
+                    <td><span class="badge bg-secondary">Client</span></td>
+                    <td><span class="badge bg-success">Active</span></td>
+                    <td>
+                      <button class="btn btn-xs btn-outline-dark" onclick="location.href='404.html'">Edit</button>
+                      <button class="btn btn-xs btn-outline-danger" onclick="location.href='404.html'">Suspend</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>#USR-0012</td>
+                    <td><strong>James Richardson</strong></td>
+                    <td>j.richardson@kanun.com</td>
+                    <td><span class="badge bg-primary">Attorney</span></td>
+                    <td><span class="badge bg-success">Active</span></td>
+                    <td>
+                      <button class="btn btn-xs btn-outline-dark" onclick="location.href='404.html'">Edit</button>
+                      <button class="btn btn-xs btn-outline-danger" onclick="location.href='404.html'">Suspend</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>#USR-0002</td>
+                    <td><strong>Sarah Mitchell</strong></td>
+                    <td>s.mitchell@kanun.com</td>
+                    <td><span class="badge bg-primary">Attorney</span></td>
+                    <td><span class="badge bg-success">Active</span></td>
+                    <td>
+                      <button class="btn btn-xs btn-outline-dark" onclick="location.href='404.html'">Edit</button>
+                      <button class="btn btn-xs btn-outline-danger" onclick="location.href='404.html'">Suspend</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Attorneys Section -->
+      <div class="dash-content admin-section d-none" id="admin-section-attorneys">
+        <div class="row g-4">
+          <div class="col-lg-12">
+            <div class="dash-card">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h6 class="dash-card-title mb-0">Firm Attorneys directory</h6>
+                <button class="btn btn-gold btn-sm" onclick="location.href='404.html'"><i class="bi bi-briefcase me-1"></i> Register Attorney</button>
+              </div>
+              <table class="table table-hover align-middle">
+                <thead>
+                  <tr>
+                    <th>Attorney Name</th>
+                    <th>Practice Area</th>
+                    <th>Active Caseload</th>
+                    <th>Hourly Rate</th>
+                    <th>Caseload Capacity</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>James Richardson</strong></td>
+                    <td>Corporate Restructuring & Compliance</td>
+                    <td>14 Cases</td>
+                    <td>$450/hr</td>
+                    <td><div class="progress" style="height: 6px; width: 100px;"><div class="progress-bar bg-success" style="width: 70%;"></div></div></td>
+                    <td><button class="btn btn-xs btn-outline-dark" onclick="location.href='404.html'">View Metrics</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Sarah Mitchell</strong></td>
+                    <td>Family & Criminal Law Defense</td>
+                    <td>18 Cases</td>
+                    <td>$400/hr</td>
+                    <td><div class="progress" style="height: 6px; width: 100px;"><div class="progress-bar bg-warning" style="width: 90%;"></div></div></td>
+                    <td><button class="btn btn-xs btn-outline-dark" onclick="location.href='404.html'">View Metrics</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>David Kumar</strong></td>
+                    <td>Immigration & Naturalization</td>
+                    <td>8 Cases</td>
+                    <td>$350/hr</td>
+                    <td><div class="progress" style="height: 6px; width: 100px;"><div class="progress-bar bg-success" style="width: 40%;"></div></div></td>
+                    <td><button class="btn btn-xs btn-outline-dark" onclick="location.href='404.html'">View Metrics</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- All Cases Section -->
+      <div class="dash-content admin-section d-none" id="admin-section-cases">
+        <div class="row g-4">
+          <div class="col-lg-12">
+            <div class="dash-card">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h6 class="dash-card-title mb-0">Firm-Wide Case Ledger</h6>
+                <button class="btn btn-gold btn-sm" onclick="location.href='404.html'"><i class="bi bi-folder-plus me-1"></i> Register New Case</button>
+              </div>
+              <table class="table table-hover align-middle">
+                <thead>
+                  <tr>
+                    <th>Case #</th>
+                    <th>Client Name</th>
+                    <th>Lead Counsel</th>
+                    <th>Filing Category</th>
+                    <th>Filing Date</th>
+                    <th>Case Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>#K-2025-001</td>
+                    <td>Tech Corp</td>
+                    <td>J. Richardson</td>
+                    <td>Corporate Restructuring</td>
+                    <td>Jan 12, 2025</td>
+                    <td><span class="status-badge active">Active</span></td>
+                    <td><button class="btn btn-xs btn-outline-dark" onclick="location.href='404.html'">Audit Case</button></td>
+                  </tr>
+                  <tr>
+                    <td>#K-2025-002</td>
+                    <td>A. Williams</td>
+                    <td>S. Mitchell</td>
+                    <td>Family Litigation</td>
+                    <td>Jan 20, 2025</td>
+                    <td><span class="status-badge review">Under Review</span></td>
+                    <td><button class="btn btn-xs btn-outline-dark" onclick="location.href='404.html'">Audit Case</button></td>
+                  </tr>
+                  <tr>
+                    <td>#K-2025-003</td>
+                    <td>R. Patel</td>
+                    <td>D. Kumar</td>
+                    <td>Visa & Immigration</td>
+                    <td>Feb 05, 2025</td>
+                    <td><span class="status-badge pending">Pending</span></td>
+                    <td><button class="btn btn-xs btn-outline-dark" onclick="location.href='404.html'">Audit Case</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Schedule Section -->
+      <div class="dash-content admin-section d-none" id="admin-section-schedule">
+        <div class="row g-4">
+          <div class="col-lg-12">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Firm Master Schedule</h6>
+              <div class="list-group">
+                <div class="list-group-item list-group-item-action p-3">
+                  <div class="d-flex w-100 justify-content-between">
+                    <h6 class="mb-1 fw-600 text-danger"><i class="bi bi-clock-fill me-1"></i> 09:30 AM - Supreme Court Hearing</h6>
+                    <small>Tomorrow</small>
+                  </div>
+                  <p class="mb-1 text-muted small">Case: State v. Sarah Williams | Lead: <strong>Sarah Mitchell</strong></p>
+                </div>
+                <div class="list-group-item list-group-item-action p-3">
+                  <div class="d-flex w-100 justify-content-between">
+                    <h6 class="mb-1 fw-600 text-warning"><i class="bi bi-clock-fill me-1"></i> 11:30 AM - Estate Settlement Deposition</h6>
+                    <small>Tomorrow</small>
+                  </div>
+                  <p class="mb-1 text-muted small">Case: Amanda Lewis Estate | Lead: <strong>Emma Lawson</strong></p>
+                </div>
+                <div class="list-group-item list-group-item-action p-3">
+                  <div class="d-flex w-100 justify-content-between">
+                    <h6 class="mb-1 fw-600 text-primary"><i class="bi bi-clock-fill me-1"></i> 02:00 PM - Board Resolution consultation</h6>
+                    <small>Tomorrow</small>
+                  </div>
+                  <p class="mb-1 text-muted small">Case: Tech Restructure | Lead: <strong>James Richardson</strong></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Analytics Section -->
+      <div class="dash-content admin-section d-none" id="admin-section-analytics">
+        <div class="row g-3 mb-4">
+          <div class="col-md-3">
+            <div class="dash-card text-center p-3">
+              <span class="text-muted small">Total Firm Revenue</span>
+              <h3 class="text-success mt-2">$1,245,000</h3>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="dash-card text-center p-3">
+              <span class="text-muted small">Case Success Rate</span>
+              <h3 class="text-gold mt-2">94.8%</h3>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="dash-card text-center p-3">
+              <span class="text-muted small">Active Retainers</span>
+              <h3 class="text-dark mt-2">184 Clients</h3>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="dash-card text-center p-3">
+              <span class="text-muted small">Average Resolution Time</span>
+              <h3 class="text-primary mt-2">4.2 Months</h3>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Practice Area Revenue Breakdown</h6>
+              <div class="perf-item"><span class="small">Corporate Restructuring</span><div class="progress-bar-wrap"><div class="progress-fill" style="width:45%"></div></div><span class="small fw-500">45%</span></div>
+              <div class="perf-item"><span class="small">Real Estate Transactions</span><div class="progress-bar-wrap"><div class="progress-fill" style="width:25%"></div></div><span class="small fw-500">25%</span></div>
+              <div class="perf-item"><span class="small">Criminal & Civil Defense</span><div class="progress-bar-wrap"><div class="progress-fill" style="width:18%"></div></div><span class="small fw-500">18%</span></div>
+              <div class="perf-item"><span class="small">Immigration Visa Services</span><div class="progress-bar-wrap"><div class="progress-fill" style="width:12%"></div></div><span class="small fw-500">12%</span></div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Firm Operational Goals</h6>
+              <p class="text-muted small">Our current targets and performance metrics for the fiscal quarter.</p>
+              <ul>
+                <li>Reduce document signing turnaround by 20% (Currently on track)</li>
+                <li>Expand Immigration practice in tri-state area (Marketing active)</li>
+                <li>Increase monthly client intake by 15% (Achieved 12% growth)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Billing Section -->
+      <div class="dash-content admin-section d-none" id="admin-section-billing">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="dash-card">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h6 class="dash-card-title mb-0">Firm-Wide Billing Invoices</h6>
+                <button class="btn btn-gold btn-sm" onclick="location.href='404.html'"><i class="bi bi-file-earmark-plus me-1"></i> Generate Invoice</button>
+              </div>
+              <table class="table table-hover align-middle">
+                <thead>
+                  <tr>
+                    <th>Invoice ID</th>
+                    <th>Client Name</th>
+                    <th>Attorney Assigned</th>
+                    <th>Amount Billed</th>
+                    <th>Billing Date</th>
+                    <th>Payment Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>#INV-2026-089</td>
+                    <td>Michael Johnson</td>
+                    <td>James Richardson</td>
+                    <td>$1,500.00</td>
+                    <td>Jun 01, 2026</td>
+                    <td><span class="badge bg-danger">Unpaid</span></td>
+                  </tr>
+                  <tr>
+                    <td>#INV-2026-042</td>
+                    <td>Amanda Lewis</td>
+                    <td>Emma Lawson</td>
+                    <td>$850.00</td>
+                    <td>May 10, 2026</td>
+                    <td><span class="badge bg-success">Paid</span></td>
+                  </tr>
+                  <tr>
+                    <td>#INV-2026-033</td>
+                    <td>Sarah Williams</td>
+                    <td>Sarah Mitchell</td>
+                    <td>$3,200.00</td>
+                    <td>May 02, 2026</td>
+                    <td><span class="badge bg-success">Paid</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Billing summary overview</h6>
+              <div class="p-3 bg-light rounded mb-3 text-center">
+                <span class="text-muted small block">Total Billed (This Month)</span>
+                <h2 class="text-dark mt-1">$148,500.00</h2>
+              </div>
+              <div class="p-3 bg-light rounded mb-3 text-center">
+                <span class="text-muted small block">Collected (Paid)</span>
+                <h2 class="text-success mt-1">$132,000.00</h2>
+              </div>
+              <div class="p-3 bg-light rounded text-center">
+                <span class="text-muted small block">Outstanding (Overdue)</span>
+                <h2 class="text-danger mt-1">$16,500.00</h2>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Settings Section -->
+      <div class="dash-content admin-section d-none" id="admin-section-settings">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="dash-card">
+              <h6 class="dash-card-title">Firm-Wide Configurations</h6>
+              <form onsubmit="location.href='404.html'; return false;">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label small">Law Firm Registered Name</label>
+                    <input type="text" class="form-control form-control-sm" value="Kanun Legal Partners LLP" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small">Primary Headquarters Address</label>
+                    <input type="text" class="form-control form-control-sm" value="123 Legal Avenue, NY 10001" required />
+                  </div>
+                  <div class="col-md-12">
+                    <label class="form-label small">General Inquiry Contact Email</label>
+                    <input type="email" class="form-control form-control-sm" value="contact@kanunlaw.com" required />
+                  </div>
+                  <div class="col-md-12">
+                    <button type="submit" class="btn btn-gold btn-sm">Save Global Settings</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="dash-card mb-3">
+              <h6 class="dash-card-title">Database & System Maintenance</h6>
+              <button class="btn btn-dark btn-sm w-100 mb-2" onclick="location.href='404.html'"><i class="bi bi-server me-2"></i>Backup Database</button>
+              <button class="btn btn-outline-dark btn-sm w-100" onclick="location.href='404.html'"><i class="bi bi-trash me-2"></i>Flush Log Cache</button>
+            </div>
+            <div class="dash-card">
+              <h6 class="dash-card-title">Global Security Policy</h6>
+              <div class="form-check form-switch mb-2">
+                <input class="form-check-input" type="checkbox" id="mfaRequire" checked />
+                <label class="form-check-label small" for="mfaRequire">Require MFA for Attorneys</label>
+              </div>
+              <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="auditLogging" checked />
+                <label class="form-check-label small" for="auditLogging">Enable audit logs</label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end admin dash -->
+
+</div><!-- end pageWrapper -->
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer" id="siteFooter">
+  <div class="footer-top">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <a href="#" class="footer-logo" onclick="showPage('home')">
+              <img src="./logo1.webp" alt="Stackly Logo" class="gold-logo" style="height: 44px; width: auto;">
+            </a>
+          </div>
+          <p class="footer-desc">Kanun Law Firm has been delivering exceptional legal services since 1995. We combine decades of expertise with a personalized approach to achieve the best outcomes for every client.</p>
+          <div class="footer-social">
+            <a href="404.html" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="404.html" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="404.html" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="404.html" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">Practice Areas</h6>
+          <ul class="footer-links">
+            <li><a href="#" onclick="showPage('practice')">Corporate Law</a></li>
+            <li><a href="#" onclick="showPage('practice')">Criminal Defense</a></li>
+            <li><a href="#" onclick="showPage('practice')">Family Law</a></li>
+            <li><a href="#" onclick="showPage('practice')">Real Estate</a></li>
+            <li><a href="#" onclick="showPage('practice')">Personal Injury</a></li>
+            <li><a href="#" onclick="showPage('practice')">Immigration</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">Quick Links</h6>
+          <ul class="footer-links">
+            <li><a href="#" onclick="showPage('home')">Home</a></li>
+            <li><a href="#" onclick="showPage('about')">About Us</a></li>
+            <li><a href="#" onclick="showPage('attorneys')">Our Attorneys</a></li>
+            <li><a href="#" onclick="showPage('blog')">Legal Blog</a></li>
+            <li><a href="#" onclick="showPage('contact')">Contact Us</a></li>
+            <li><a href="#" onclick="showPage('login')">Client Login</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="footer-heading">Contact Info</h6>
+          <ul class="footer-contact-list">
+            <li><i class="bi bi-geo-alt-fill text-gold"></i><span>123 Legal Avenue, Suite 400<br>New York, NY 10001</span></li>
+            <li><i class="bi bi-telephone-fill text-gold"></i><span>+1 (800) 526-5867</span></li>
+            <li><i class="bi bi-envelope-fill text-gold"></i><span>contact@kanunlaw.com</span></li>
+            <li><i class="bi bi-clock-fill text-gold"></i><span>Mon–Fri: 9AM – 6PM</span></li>
+          </ul>
+          <div class="footer-newsletter mt-3">
+            <form class="input-group" onsubmit="handleNewsletter(event)">
+              <input type="email" class="form-control" placeholder="Subscribe to newsletter" required />
+              <button class="btn btn-gold" type="submit"><i class="bi bi-send"></i></button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="mb-0 small">© 2025 Kanun Law Firm. All Rights Reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+          <a href="#" class="footer-bottom-link">Privacy Policy</a>
+          <a href="#" class="footer-bottom-link">Terms of Service</a>
+          <a href="#" class="footer-bottom-link">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js?v=2"></script>
+<script>
+  document.querySelectorAll('.dash-nav-item').forEach(function(btn) {
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = this.getAttribute('data-target');
+      if (!target) return;
+      document.querySelectorAll('.dash-nav-item').forEach(function(n) { n.classList.remove('active'); });
+      this.classList.add('active');
+      document.querySelectorAll('.dash-content').forEach(function(s) { s.classList.add('d-none'); });
+      const layout = document.querySelector('.dashboard-layout');
+      const isClient = layout && !layout.querySelector('.attorney-sidebar') && !layout.querySelector('.admin-sidebar');
+      const isAttorney = layout && layout.querySelector('.attorney-sidebar');
+      const isAdmin = layout && layout.querySelector('.admin-sidebar');
+      const prefix = isClient ? 'client-section-' : (isAttorney ? 'attorney-section-' : (isAdmin ? 'admin-section-' : ''));
+      const targetEl = document.getElementById(prefix + target);
+      if (targetEl) {
+        targetEl.classList.remove('d-none');
+      }
+    });
+  });
+  if (!document.querySelector('.dashboard-nav-fix')) {
+    document.querySelectorAll('.dash-nav-item')[0]?.click();
+  }
+</script>
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 150);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.pricing-card').forEach((el) => observer.observe(el));
+</script>
+</body>
+</html>
